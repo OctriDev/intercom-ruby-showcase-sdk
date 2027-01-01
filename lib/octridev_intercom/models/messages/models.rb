@@ -64,7 +64,7 @@ module OctridevIntercom
     INAPP = 'inapp'
     FACEBOOK = 'facebook'
     TWITTER = 'twitter'
-    VALUES = ['email', 'inapp', 'facebook', 'twitter'].freeze
+    VALUES = %w[email inapp facebook twitter].freeze
     def self.from_value(value)
       value
     end

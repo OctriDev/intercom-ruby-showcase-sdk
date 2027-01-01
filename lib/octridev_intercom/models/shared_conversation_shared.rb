@@ -12,8 +12,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The content type of the file
@@ -46,8 +45,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the CDA updated
@@ -77,8 +75,7 @@ module OctridevIntercom
       previous: 'previous'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[previous].freeze
 
     # @return [String] Current value of the CDA updated
@@ -109,6 +106,7 @@ module OctridevIntercom
   # conversation_attribute_updated_by_admin .
   class ConversationAttributeUpdatedByAdmin
     include EventDetails
+
     FIELDS = {
       attribute: 'attribute',
       value: 'value'
@@ -149,8 +147,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the CDA updated
@@ -180,8 +177,7 @@ module OctridevIntercom
       previous: 'previous'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[previous].freeze
 
     # @return [String] Current value of the CDA updated
@@ -211,6 +207,7 @@ module OctridevIntercom
   # user for conversation part type conversation_attribute_updated_by_user .
   class ConversationAttributeUpdatedByUser
     include EventDetails
+
     FIELDS = {
       attribute: 'attribute',
       value: 'value'
@@ -251,8 +248,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the workflow
@@ -281,8 +277,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the CDA updated
@@ -311,8 +306,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Value of the CDA updated
@@ -341,6 +335,7 @@ module OctridevIntercom
   # conversation part type conversation_attribute_updated_by_workflow .
   class ConversationAttributeUpdatedByWorkflow
     include EventDetails
+
     FIELDS = {
       workflow: 'workflow',
       attribute: 'attribute',
@@ -388,8 +383,7 @@ module OctridevIntercom
       current: 'current'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[initial current].freeze
 
     # @return [String] The channel through which the conversation was originally
@@ -479,8 +473,7 @@ module OctridevIntercom
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of external system the reference points to.
@@ -520,8 +513,7 @@ module OctridevIntercom
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[url].freeze
 
     attr_reader :created_at, :type, :url
@@ -553,8 +545,7 @@ module OctridevIntercom
       original: 'original'
     }.freeze
     REQUIRED_FIELDS = %i[original].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The locale code identifying the language the reply was

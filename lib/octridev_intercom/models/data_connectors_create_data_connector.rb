@@ -10,8 +10,7 @@ module OctridevIntercom
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The header name.
@@ -181,7 +180,7 @@ module OctridevIntercom
     LEADS = 'leads'
     USERS = 'users'
     VISITORS = 'visitors'
-    VALUES = ['leads', 'users', 'visitors'].freeze
+    VALUES = %w[leads users visitors].freeze
     def self.from_value(value)
       value
     end
@@ -192,7 +191,7 @@ module OctridevIntercom
     INTEGER = 'integer'
     DECIMAL = 'decimal'
     BOOLEAN = 'boolean'
-    VALUES = ['string', 'integer', 'decimal', 'boolean'].freeze
+    VALUES = %w[string integer decimal boolean].freeze
     def self.from_value(value)
       value
     end
@@ -204,7 +203,7 @@ module OctridevIntercom
     PUT = 'put'
     DELETE = 'delete'
     PATCH = 'patch'
-    VALUES = ['get', 'post', 'put', 'delete', 'patch'].freeze
+    VALUES = %w[get post put delete patch].freeze
     def self.from_value(value)
       value
     end
@@ -216,8 +215,7 @@ module OctridevIntercom
       starting_after: 'starting_after'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The cursor value to use for the next page.
@@ -287,6 +285,7 @@ module OctridevIntercom
   # A paginated list of data connector execution results.
   class DataConnectorExecutionResultList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -359,8 +358,7 @@ module OctridevIntercom
       starting_after: 'starting_after'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The cursor value to use for the next page.
@@ -429,6 +427,7 @@ module OctridevIntercom
   # A paginated list of data connectors.
   class DataConnectorList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -500,8 +499,7 @@ module OctridevIntercom
       starting_after: 'starting_after'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The cursor value to use for the next page.
@@ -571,6 +569,7 @@ module OctridevIntercom
   # A paginated list of data connector versions, newest first.
   class DataConnectorVersionList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',

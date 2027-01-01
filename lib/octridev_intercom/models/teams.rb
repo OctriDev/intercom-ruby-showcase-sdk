@@ -11,8 +11,7 @@ module OctridevIntercom
       secondary_admin_ids: 'secondary_admin_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[primary_admin_ids secondary_admin_ids].freeze
 
     # @return [Array_of_Integer] The primary admin ids for the team
@@ -41,6 +40,7 @@ module OctridevIntercom
   # This will return a list of team objects for the App.
   class TeamList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       teams: 'teams'
@@ -102,8 +102,7 @@ module OctridevIntercom
       snoozed: 'snoozed'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type
@@ -139,6 +138,7 @@ module OctridevIntercom
   # A list of team metrics.
   class TeamMetricList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'

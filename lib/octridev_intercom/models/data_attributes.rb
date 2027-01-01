@@ -9,8 +9,7 @@ module OctridevIntercom
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value
@@ -126,7 +125,7 @@ module OctridevIntercom
     BOOLEAN = 'boolean'
     DATETIME = 'datetime'
     DATE = 'date'
-    VALUES = ['string', 'integer', 'float', 'boolean', 'datetime', 'date'].freeze
+    VALUES = %w[string integer float boolean datetime date].freeze
     def self.from_value(value)
       value
     end
@@ -135,7 +134,7 @@ module OctridevIntercom
   module CreateDataAttributeRequestModel
     CONTACT = 'contact'
     COMPANY = 'company'
-    VALUES = ['contact', 'company'].freeze
+    VALUES = %w[contact company].freeze
     def self.from_value(value)
       value
     end
@@ -145,6 +144,7 @@ module OctridevIntercom
   # companies.
   class DataAttributeList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -199,7 +199,7 @@ module OctridevIntercom
   module ListDataAttributesModel
     CONTACT = 'contact'
     COMPANY = 'company'
-    VALUES = ['contact', 'company'].freeze
+    VALUES = %w[contact company].freeze
     def self.from_value(value)
       value
     end
@@ -210,8 +210,7 @@ module OctridevIntercom
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :value
@@ -271,11 +270,9 @@ module OctridevIntercom
 
   module UpdateDataAttributeRequest
     def self.from_hash(hash)
-      begin
-        return UpdateDataAttributeRequestListAttribute.from_hash(hash)
-      rescue ::StandardError
-        hash
-      end
+      UpdateDataAttributeRequestListAttribute.from_hash(hash)
+    rescue ::StandardError
+      hash
     end
   end
 end

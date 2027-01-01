@@ -137,7 +137,7 @@ module OctridevIntercom
   module UpdateArticleRequestState
     PUBLISHED = 'published'
     DRAFT = 'draft'
-    VALUES = ['published', 'draft'].freeze
+    VALUES = %w[published draft].freeze
     def self.from_value(value)
       value
     end
@@ -156,8 +156,7 @@ module OctridevIntercom
       assignee_id: 'assignee_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Hash] The attributes set on the ticket.

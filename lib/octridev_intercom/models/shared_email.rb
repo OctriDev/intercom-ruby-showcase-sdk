@@ -13,8 +13,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[name].freeze
 
     # @return [String] The type of email address header

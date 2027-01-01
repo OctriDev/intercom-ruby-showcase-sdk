@@ -79,7 +79,7 @@ module OctridevIntercom
   module OfficeHoursExceptionExceptionType
     CLOSED = 'closed'
     CUSTOM_HOURS = 'custom_hours'
-    VALUES = ['closed', 'custom_hours'].freeze
+    VALUES = %w[closed custom_hours].freeze
     def self.from_value(value)
       value
     end
@@ -154,8 +154,7 @@ module OctridevIntercom
       day_of_week: 'day_of_week'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Minute the interval starts. For schedules, offset from the
@@ -198,8 +197,7 @@ module OctridevIntercom
       end_minute: 'end_minute'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Minute the interval starts. For schedules, offset from the

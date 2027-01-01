@@ -106,7 +106,7 @@ module OctridevIntercom
   module ArticleContentState
     PUBLISHED = 'published'
     DRAFT = 'draft'
-    VALUES = ['published', 'draft'].freeze
+    VALUES = %w[published draft].freeze
     def self.from_value(value)
       value
     end
@@ -213,7 +213,7 @@ module OctridevIntercom
   module ArticleContentRequestState
     PUBLISHED = 'published'
     DRAFT = 'draft'
-    VALUES = ['published', 'draft'].freeze
+    VALUES = %w[published draft].freeze
     def self.from_value(value)
       value
     end
@@ -230,6 +230,7 @@ module OctridevIntercom
   # This will return a list of articles for the App.
   class ArticleList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',

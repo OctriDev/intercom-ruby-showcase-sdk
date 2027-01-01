@@ -14,8 +14,7 @@ module OctridevIntercom
       metadata: 'metadata'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the event that occurred. This is presented to
@@ -66,8 +65,7 @@ module OctridevIntercom
       last: 'last'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the event that occurred. A good event name is
@@ -146,6 +144,7 @@ module OctridevIntercom
   # This will return a summary of data events for the App.
   class DataEventSummary
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       email: 'email',
@@ -216,8 +215,7 @@ module OctridevIntercom
       description: 'description'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the event
@@ -254,8 +252,7 @@ module OctridevIntercom
       user_id: 'user_id'
     }.freeze
     REQUIRED_FIELDS = %i[user_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :user_id
@@ -283,8 +280,7 @@ module OctridevIntercom
       intercom_user_id: 'intercom_user_id'
     }.freeze
     REQUIRED_FIELDS = %i[intercom_user_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :intercom_user_id
@@ -312,8 +308,7 @@ module OctridevIntercom
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :email

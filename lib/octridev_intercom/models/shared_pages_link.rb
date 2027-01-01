@@ -68,8 +68,7 @@ module OctridevIntercom
       height: 'height'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of attachment
@@ -112,8 +111,7 @@ module OctridevIntercom
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[id].freeze
 
     attr_reader :type, :id
@@ -141,6 +139,7 @@ module OctridevIntercom
     include ContactSearchRequestQuery
     include SearchRequestQuery
     include CompanySearchRequestQuery
+
     FIELDS = {
       field: 'field',
       operator: 'operator',
@@ -261,7 +260,7 @@ module OctridevIntercom
     MISSED = 'missed'
     CANCELLED = 'cancelled'
     ACTIVE = 'active'
-    VALUES = ['hit', 'missed', 'cancelled', 'active'].freeze
+    VALUES = %w[hit missed cancelled active].freeze
     def self.from_value(value)
       value
     end
@@ -276,8 +275,7 @@ module OctridevIntercom
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] value is "social_profile"
@@ -356,8 +354,7 @@ module OctridevIntercom
       starting_after: 'starting_after'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[starting_after].freeze
 
     # @return [Integer] The number of results to fetch per page.
@@ -388,6 +385,7 @@ module OctridevIntercom
   # A list of subscription type objects.
   class SubscriptionTypeList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -443,6 +441,7 @@ module OctridevIntercom
   # A list of tags objects in the workspace.
   class TagList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -551,8 +550,7 @@ module OctridevIntercom
       secondary_team_ids: 'secondary_team_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[primary_team_ids secondary_team_ids].freeze
 
     # @return [Array_of_Integer] The primary team ids for the team
@@ -586,8 +584,7 @@ module OctridevIntercom
       locale: 'locale'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The localised name of the subscription type.

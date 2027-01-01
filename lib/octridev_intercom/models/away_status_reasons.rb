@@ -16,8 +16,7 @@ module OctridevIntercom
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type
@@ -57,6 +56,7 @@ module OctridevIntercom
   # A list of away status reasons.
   class AwayStatusReasonList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'

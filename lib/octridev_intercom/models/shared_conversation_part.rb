@@ -150,7 +150,7 @@ module OctridevIntercom
     OPEN = 'open'
     CLOSED = 'closed'
     SNOOZED = 'snoozed'
-    VALUES = ['open', 'closed', 'snoozed'].freeze
+    VALUES = %w[open closed snoozed].freeze
     def self.from_value(value)
       value
     end
@@ -169,8 +169,7 @@ module OctridevIntercom
       is_ai_answer: 'is_ai_answer'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[name email].freeze
 
     # @return [String] The type of the author
@@ -214,8 +213,7 @@ module OctridevIntercom
       translations: 'translations'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[translations].freeze
 
     # @return [String] The text to display in this quick reply option.
@@ -436,7 +434,7 @@ module OctridevIntercom
     TEAM = 'team'
     BOT = 'bot'
     WORKFLOW = 'workflow'
-    VALUES = ['admin', 'team', 'bot', 'workflow'].freeze
+    VALUES = %w[admin team bot workflow].freeze
     def self.from_value(value)
       value
     end
@@ -450,8 +448,7 @@ module OctridevIntercom
       response_time: 'response_time'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] Id of the assigned team.
@@ -487,8 +484,7 @@ module OctridevIntercom
       drop_reason: 'drop_reason'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[drop_reason].freeze
 
     # @return [String] The recipient type. One of `to`, `cc`, or `bcc`.
@@ -522,8 +518,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[name].freeze
 
     # @return [String] The Reply-To email address.
@@ -649,8 +644,7 @@ module OctridevIntercom
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[id name email].freeze
 
     # @return [String] The type of the author.

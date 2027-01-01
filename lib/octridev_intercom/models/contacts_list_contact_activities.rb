@@ -102,8 +102,7 @@ module OctridevIntercom
       starting_after: 'starting_after'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The cursor value to use for the next page.
@@ -172,6 +171,7 @@ module OctridevIntercom
   # A paginated list of contact activity events.
   class ContactActivityList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -293,6 +293,7 @@ module OctridevIntercom
   # A list of Company Objects
   class ContactAttachedCompanies
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       companies: 'companies',
@@ -466,6 +467,7 @@ module OctridevIntercom
   # Contacts are your users in Intercom.
   class ContactList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -616,7 +618,7 @@ module OctridevIntercom
   module ContactSearchRequestSortOrder
     ASCENDING = 'ascending'
     DESCENDING = 'descending'
-    VALUES = ['ascending', 'descending'].freeze
+    VALUES = %w[ascending descending].freeze
     def self.from_value(value)
       value
     end
@@ -631,6 +633,7 @@ module OctridevIntercom
   # A list of segments objects attached to a specific contact.
   class ContactSegments
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'

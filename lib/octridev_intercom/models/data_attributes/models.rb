@@ -107,7 +107,7 @@ module OctridevIntercom
     FLOAT = 'float'
     BOOLEAN = 'boolean'
     DATE = 'date'
-    VALUES = ['string', 'integer', 'float', 'boolean', 'date'].freeze
+    VALUES = %w[string integer float boolean date].freeze
     def self.from_value(value)
       value
     end
@@ -116,7 +116,7 @@ module OctridevIntercom
   module DataAttributeModel
     CONTACT = 'contact'
     COMPANY = 'company'
-    VALUES = ['contact', 'company'].freeze
+    VALUES = %w[contact company].freeze
     def self.from_value(value)
       value
     end

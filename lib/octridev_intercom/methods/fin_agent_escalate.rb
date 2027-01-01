@@ -41,7 +41,7 @@ module OctridevIntercom
         context: nil,
         request_options: nil
       )
-        Validation.if_given(context) { Validation.validate_length('context', context, max: 10000) }
+        Validation.if_given(context) { Validation.validate_length('context', context, max: 10_000) }
 
         SdkClient.request(
           'POST',

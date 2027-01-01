@@ -382,8 +382,7 @@ module OctridevIntercom
           method: 'method'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The kind of capability — `procedure` for a runnable

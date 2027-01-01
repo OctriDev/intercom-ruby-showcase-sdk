@@ -44,6 +44,7 @@ module OctridevIntercom
 
   class ConversationAttributeRelationshipType
     include ConversationAttribute
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -135,7 +136,7 @@ module OctridevIntercom
   module ConversationAttributeRelationshipTypeReferenceType
     ONE = 'one'
     MANY = 'many'
-    VALUES = ['one', 'many'].freeze
+    VALUES = %w[one many].freeze
     def self.from_value(value)
       value
     end
@@ -143,6 +144,7 @@ module OctridevIntercom
 
   class ConversationAttributeStringType
     include ConversationAttribute
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -229,6 +231,7 @@ module OctridevIntercom
 
   class CreateConversationAttributeBooleanRequest
     include CreateConversationAttributeRequest
+
     FIELDS = {
       name: 'name',
       description: 'description',
@@ -289,6 +292,7 @@ module OctridevIntercom
 
   class CreateConversationAttributeDatetimeRequest
     include CreateConversationAttributeRequest
+
     FIELDS = {
       name: 'name',
       description: 'description',
@@ -349,6 +353,7 @@ module OctridevIntercom
 
   class CreateConversationAttributeDecimalRequest
     include CreateConversationAttributeRequest
+
     FIELDS = {
       name: 'name',
       description: 'description',
@@ -409,6 +414,7 @@ module OctridevIntercom
 
   class CreateConversationAttributeFilesRequest
     include CreateConversationAttributeRequest
+
     FIELDS = {
       name: 'name',
       description: 'description',
@@ -469,6 +475,7 @@ module OctridevIntercom
 
   class CreateConversationAttributeIntegerRequest
     include CreateConversationAttributeRequest
+
     FIELDS = {
       name: 'name',
       description: 'description',
@@ -529,6 +536,7 @@ module OctridevIntercom
 
   class CreateConversationAttributeListRequest
     include CreateConversationAttributeRequest
+
     FIELDS = {
       name: 'name',
       description: 'description',
@@ -600,8 +608,7 @@ module OctridevIntercom
       label: 'label'
     }.freeze
     REQUIRED_FIELDS = %i[label].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The label for the new option.
@@ -665,6 +672,7 @@ module OctridevIntercom
 
   class CreateConversationAttributeRelationshipRequest
     include CreateConversationAttributeRequest
+
     FIELDS = {
       name: 'name',
       description: 'description',

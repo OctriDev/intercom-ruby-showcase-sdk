@@ -75,7 +75,7 @@ module OctridevIntercom
   module ContentImportSourceStatus
     ACTIVE = 'active'
     DEACTIVATED = 'deactivated'
-    VALUES = ['active', 'deactivated'].freeze
+    VALUES = %w[active deactivated].freeze
     def self.from_value(value)
       value
     end
@@ -85,7 +85,7 @@ module OctridevIntercom
     API = 'api'
     AUTOMATIC = 'automatic'
     MANUAL = 'manual'
-    VALUES = ['api', 'automatic', 'manual'].freeze
+    VALUES = %w[api automatic manual].freeze
     def self.from_value(value)
       value
     end
@@ -102,6 +102,7 @@ module OctridevIntercom
   # This will return a list of the content import sources for the App.
   class ContentImportSourcesList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',
@@ -285,6 +286,7 @@ module OctridevIntercom
   # This will return a list of external pages for the App.
   class ExternalPagesList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',

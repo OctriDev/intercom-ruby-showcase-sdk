@@ -18,6 +18,7 @@ module OctridevIntercom
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['data_type']]&.call
       return type.from_hash(hash) if type
 

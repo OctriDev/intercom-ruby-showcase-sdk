@@ -17,8 +17,7 @@ module OctridevIntercom
       default_address_settings_id: 'default_address_settings_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The type of object
@@ -60,6 +59,7 @@ module OctridevIntercom
   # A list of brands
   class BrandList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'

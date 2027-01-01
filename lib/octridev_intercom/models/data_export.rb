@@ -11,8 +11,7 @@ module OctridevIntercom
       created_at_before: 'created_at_before'
     }.freeze
     REQUIRED_FIELDS = %i[created_at_after created_at_before].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The start date that you request data for. It must be
@@ -71,8 +70,7 @@ module OctridevIntercom
       first_hard_bounce: 'first_hard_bounce'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The user_id of the user who was sent the message.

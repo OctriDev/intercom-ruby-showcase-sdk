@@ -7,7 +7,7 @@ module OctridevIntercom
   module UpdateArticleRequestRequestState
     PUBLISHED = 'published'
     DRAFT = 'draft'
-    VALUES = ['published', 'draft'].freeze
+    VALUES = %w[published draft].freeze
     def self.from_value(value)
       value
     end

@@ -7,6 +7,7 @@ module OctridevIntercom
   # A paginated list of audience objects.
   class AudienceList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -124,8 +125,7 @@ module OctridevIntercom
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The attribute to filter on.

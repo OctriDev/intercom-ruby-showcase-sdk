@@ -54,11 +54,11 @@ module OctridevIntercom
     TELEGRAM_DATA_CANNOT_BE_MERGED = 'telegram_data_cannot_be_merged'
     MS_TEAMS_DATA_CANNOT_BE_MERGED = 'ms_teams_data_cannot_be_merged'
     PHONE_DATA_CANNOT_BE_MERGED = 'phone_data_cannot_be_merged'
-    VALUES = [
-      'source_same_as_target', 'invalid_merge_role_pair', 'no_shared_identifier', 'facebook_user',
-      'external_lead_channel_not_allowed', 'mailing_list', 'whatsapp_data_cannot_be_merged',
-      'telegram_data_cannot_be_merged', 'ms_teams_data_cannot_be_merged',
-      'phone_data_cannot_be_merged'
+    VALUES = %w[
+      source_same_as_target invalid_merge_role_pair no_shared_identifier facebook_user
+      external_lead_channel_not_allowed mailing_list whatsapp_data_cannot_be_merged
+      telegram_data_cannot_be_merged ms_teams_data_cannot_be_merged
+      phone_data_cannot_be_merged
     ].freeze
     def self.from_value(value)
       value
@@ -74,8 +74,7 @@ module OctridevIntercom
       into: 'into'
     }.freeze
     REQUIRED_FIELDS = %i[from into].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of non-ticket conversations on the lead that
@@ -111,8 +110,7 @@ module OctridevIntercom
       into: 'into'
     }.freeze
     REQUIRED_FIELDS = %i[from into].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of tickets on the lead that would be reassigned
@@ -146,8 +144,7 @@ module OctridevIntercom
       into: 'into'
     }.freeze
     REQUIRED_FIELDS = %i[from into].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of phone calls on the lead that would be
@@ -182,8 +179,7 @@ module OctridevIntercom
       into: 'into'
     }.freeze
     REQUIRED_FIELDS = %i[from into].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of tags on the lead that would be added to the
@@ -217,8 +213,7 @@ module OctridevIntercom
       into: 'into'
     }.freeze
     REQUIRED_FIELDS = %i[from into].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The number of notes on the lead that would be reassigned
@@ -322,8 +317,7 @@ module OctridevIntercom
       custom_attribute_names: 'custom_attribute_names'
     }.freeze
     REQUIRED_FIELDS = %i[from into].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier for the contact to merge away from
@@ -425,8 +419,7 @@ module OctridevIntercom
       custom_attributes: 'custom_attributes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[
       email_verified phone name avatar signed_up_at last_seen_at owner_id unsubscribed_from_emails
       custom_attributes

@@ -11,8 +11,7 @@ module OctridevIntercom
           conversation_ids: 'conversation_ids'
         }.freeze
         REQUIRED_FIELDS = %i[conversation_ids].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Array_of_String] A list of conversation ids to fetch calls for.

@@ -76,7 +76,7 @@ module OctridevIntercom
   module SubscriptionTypeConsentType
     OPT_OUT = 'opt_out'
     OPT_IN = 'opt_in'
-    VALUES = ['opt_out', 'opt_in'].freeze
+    VALUES = %w[opt_out opt_in].freeze
     def self.from_value(value)
       value
     end
@@ -85,7 +85,7 @@ module OctridevIntercom
   module SubscriptionTypeContentTypesItem
     EMAIL = 'email'
     SMS_MESSAGE = 'sms_message'
-    VALUES = ['email', 'sms_message'].freeze
+    VALUES = %w[email sms_message].freeze
     def self.from_value(value)
       value
     end
@@ -95,7 +95,7 @@ module OctridevIntercom
     LIVE = 'live'
     DRAFT = 'draft'
     ARCHIVED = 'archived'
-    VALUES = ['live', 'draft', 'archived'].freeze
+    VALUES = %w[live draft archived].freeze
     def self.from_value(value)
       value
     end

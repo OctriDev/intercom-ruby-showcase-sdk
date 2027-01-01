@@ -25,12 +25,12 @@ module OctridevIntercom
       'non_fin_standalone_action_identity_verification_error'
     REQUEST_VALIDATION_ERROR = 'request_validation_error'
     CLIENT_SIDE_ACTION_ERROR = 'client_side_action_error'
-    VALUES = [
-      'request_configuration_error', 'faraday_error', '3rd_party_error', 'response_mapping_error',
-      'token_refresh_error', 'fin_action_response_formatting_error',
-      'fin_action_identity_verification_error', 'email_verification_error',
-      'non_fin_standalone_action_identity_verification_error', 'request_validation_error',
-      'client_side_action_error'
+    VALUES = %w[
+      request_configuration_error faraday_error 3rd_party_error response_mapping_error
+      token_refresh_error fin_action_response_formatting_error
+      fin_action_identity_verification_error email_verification_error
+      non_fin_standalone_action_identity_verification_error request_validation_error
+      client_side_action_error
     ].freeze
     def self.from_value(value)
       value
@@ -40,7 +40,7 @@ module OctridevIntercom
   module ListDataConnectorExecutionResultsIncludeBodies
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -49,7 +49,7 @@ module OctridevIntercom
   module ListDataConnectorExecutionResultsSuccess
     TRUE = 'true'
     FALSE = 'false'
-    VALUES = ['true', 'false'].freeze
+    VALUES = %w[true false].freeze
     def self.from_value(value)
       value
     end
@@ -58,7 +58,7 @@ module OctridevIntercom
   module RetrieveDataConnectorStateVersion
     DRAFT = 'draft'
     LIVE = 'live'
-    VALUES = ['draft', 'live'].freeze
+    VALUES = %w[draft live].freeze
     def self.from_value(value)
       value
     end
@@ -70,8 +70,7 @@ module OctridevIntercom
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The header name.
@@ -247,7 +246,7 @@ module OctridevIntercom
     LEADS = 'leads'
     USERS = 'users'
     VISITORS = 'visitors'
-    VALUES = ['leads', 'users', 'visitors'].freeze
+    VALUES = %w[leads users visitors].freeze
     def self.from_value(value)
       value
     end
@@ -258,7 +257,7 @@ module OctridevIntercom
     INTEGER = 'integer'
     DECIMAL = 'decimal'
     BOOLEAN = 'boolean'
-    VALUES = ['string', 'integer', 'decimal', 'boolean'].freeze
+    VALUES = %w[string integer decimal boolean].freeze
     def self.from_value(value)
       value
     end
@@ -270,7 +269,7 @@ module OctridevIntercom
     PUT = 'put'
     DELETE = 'delete'
     PATCH = 'patch'
-    VALUES = ['get', 'post', 'put', 'delete', 'patch'].freeze
+    VALUES = %w[get post put delete patch].freeze
     def self.from_value(value)
       value
     end
@@ -279,7 +278,7 @@ module OctridevIntercom
   module UpdateDataConnectorRequestState
     DRAFT = 'draft'
     LIVE = 'live'
-    VALUES = ['draft', 'live'].freeze
+    VALUES = %w[draft live].freeze
     def self.from_value(value)
       value
     end
@@ -291,8 +290,7 @@ module OctridevIntercom
       note: 'note'
     }.freeze
     REQUIRED_FIELDS = %i[note].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[note].freeze
 
     # @return [String] The new note for the version. Sending `null`, an empty

@@ -61,7 +61,7 @@ module OctridevIntercom
   module DynamicContentCreateRequestContentType
     INLINE = 'inline'
     BLOCK = 'block'
-    VALUES = ['inline', 'block'].freeze
+    VALUES = %w[inline block].freeze
     def self.from_value(value)
       value
     end
@@ -70,6 +70,7 @@ module OctridevIntercom
   # A paginated list of dynamic content.
   class DynamicContentList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -188,8 +189,7 @@ module OctridevIntercom
       intentionally_empty: 'intentionally_empty'
     }.freeze
     REQUIRED_FIELDS = %i[locale].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[brand_id].freeze
 
     # @return [String] The locale of the variation. Each locale can appear once

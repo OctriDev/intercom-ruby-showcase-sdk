@@ -124,7 +124,7 @@ module OctridevIntercom
     LIVE = 'live'
     DRAFT = 'draft'
     PAUSED = 'paused'
-    VALUES = ['live', 'draft', 'paused'].freeze
+    VALUES = %w[live draft paused].freeze
     def self.from_value(value)
       value
     end

@@ -14,8 +14,7 @@ module OctridevIntercom
       deleted_at: 'deleted_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] String representing the object's type. Always has the value

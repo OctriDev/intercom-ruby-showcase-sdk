@@ -122,7 +122,7 @@ module OctridevIntercom
   module NewsItemRequestState
     DRAFT = 'draft'
     LIVE = 'live'
-    VALUES = ['draft', 'live'].freeze
+    VALUES = %w[draft live].freeze
     def self.from_value(value)
       value
     end
@@ -131,6 +131,7 @@ module OctridevIntercom
   # Paginated Response
   class PaginatedResponse
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',
@@ -198,6 +199,7 @@ module OctridevIntercom
   module PaginatedResponseDataItem
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       mapping = { 'news-item' => NewsItem, 'newsfeed' => Newsfeed }
       type = mapping[hash['type']]
       return type.from_hash(hash) if type

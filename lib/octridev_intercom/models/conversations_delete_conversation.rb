@@ -7,6 +7,7 @@ module OctridevIntercom
   # Payload of the request to reply on behalf of a contact using their `user_id`
   class ContactReplyUserIdRequest
     include ContactReplyConversationRequest
+
     FIELDS = {
       message_type: 'message_type',
       type: 'type',
@@ -141,6 +142,7 @@ module OctridevIntercom
   # directly sends a message to a single contact.
   class ConversationList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       conversations: 'conversations',
@@ -210,8 +212,7 @@ module OctridevIntercom
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[type id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The role of the participant. Can be "user" or "lead"
@@ -417,7 +418,7 @@ module OctridevIntercom
     LEAD = 'lead'
     USER = 'user'
     CONTACT = 'contact'
-    VALUES = ['lead', 'user', 'contact'].freeze
+    VALUES = %w[lead user contact].freeze
     def self.from_value(value)
       value
     end
@@ -428,8 +429,7 @@ module OctridevIntercom
       intercom_user_id: 'intercom_user_id'
     }.freeze
     REQUIRED_FIELDS = %i[intercom_user_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The identifier for the contact as given by Intercom.
@@ -458,8 +458,7 @@ module OctridevIntercom
       user_id: 'user_id'
     }.freeze
     REQUIRED_FIELDS = %i[user_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The external_id you have defined for the contact who is
@@ -489,8 +488,7 @@ module OctridevIntercom
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The email you have defined for the contact who is being
@@ -524,6 +522,7 @@ module OctridevIntercom
   # A paginated list of deleted conversation IDs.
   class DeletedConversationList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       conversations: 'conversations',
@@ -584,8 +583,7 @@ module OctridevIntercom
       admin_id: 'admin_id'
     }.freeze
     REQUIRED_FIELDS = %i[admin_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The `id` of the admin who is performing the action.
@@ -659,7 +657,7 @@ module OctridevIntercom
   module HandlingEventType
     PAUSED = 'paused'
     RESUMED = 'resumed'
-    VALUES = ['paused', 'resumed'].freeze
+    VALUES = %w[paused resumed].freeze
     def self.from_value(value)
       value
     end

@@ -74,8 +74,7 @@ module OctridevIntercom
       custom_attributes: 'custom_attributes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[
       email_verified phone name avatar signed_up_at last_seen_at owner_id unsubscribed_from_emails
       custom_attributes
@@ -205,7 +204,7 @@ module OctridevIntercom
   module DeletedContactRole
     USER = 'user'
     LEAD = 'lead'
-    VALUES = ['user', 'lead'].freeze
+    VALUES = %w[user lead].freeze
     def self.from_value(value)
       value
     end
@@ -217,7 +216,7 @@ module OctridevIntercom
     MERGED = 'merged'
     PENDING_DELETION = 'pending_deletion'
     PERMANENTLY_DELETED = 'permanently_deleted'
-    VALUES = ['archived', 'blocked', 'merged', 'pending_deletion', 'permanently_deleted'].freeze
+    VALUES = %w[archived blocked merged pending_deletion permanently_deleted].freeze
     def self.from_value(value)
       value
     end
@@ -270,6 +269,7 @@ module OctridevIntercom
   # A paginated list of deleted contacts.
   class DeletedContactList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -341,7 +341,7 @@ module OctridevIntercom
   module ListContactMergeHistoryOrder
     ASC = 'asc'
     DESC = 'desc'
-    VALUES = ['asc', 'desc'].freeze
+    VALUES = %w[asc desc].freeze
     def self.from_value(value)
       value
     end
@@ -355,8 +355,7 @@ module OctridevIntercom
       skip_duplicate_validation: 'skip_duplicate_validation'
     }.freeze
     REQUIRED_FIELDS = %i[from into].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier for the contact to merge away from.
@@ -390,6 +389,7 @@ module OctridevIntercom
   # A paginated list of merge history entries for a contact.
   class MergeHistoryList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -451,6 +451,7 @@ module OctridevIntercom
   # Returned when the merge is allowed.
   class MergePreviewAllowed
     include MergePreviewResponse
+
     FIELDS = {
       allowed: 'allowed',
       summary: 'summary'
@@ -554,7 +555,7 @@ module OctridevIntercom
     ADOPTED = 'adopted'
     DISCARDED = 'discarded'
     MERGED = 'merged'
-    VALUES = ['adopted', 'discarded', 'merged'].freeze
+    VALUES = %w[adopted discarded merged].freeze
     def self.from_value(value)
       value
     end
@@ -603,6 +604,7 @@ module OctridevIntercom
   # Returned when the merge is not allowed.
   class MergePreviewBlocked
     include MergePreviewResponse
+
     FIELDS = {
       allowed: 'allowed',
       reasons: 'reasons'

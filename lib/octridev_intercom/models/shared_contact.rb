@@ -60,8 +60,7 @@ module OctridevIntercom
       city: 'city'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[type country region city].freeze
 
     # @return [String] Always location

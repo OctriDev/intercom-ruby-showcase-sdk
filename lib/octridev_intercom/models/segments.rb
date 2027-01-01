@@ -8,6 +8,7 @@ module OctridevIntercom
   # object if the response is paginated.
   class SegmentList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       segments: 'segments',

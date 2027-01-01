@@ -13,8 +13,7 @@ module OctridevIntercom
           deleted: 'deleted'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id, :object, :deleted
@@ -44,8 +43,7 @@ module OctridevIntercom
           deleted: 'deleted'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :id, :object, :deleted

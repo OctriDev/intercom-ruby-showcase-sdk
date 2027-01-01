@@ -7,6 +7,7 @@ module OctridevIntercom
   # A list of banners a contact currently matches.
   class BannerList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'

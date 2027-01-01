@@ -7,6 +7,7 @@ module OctridevIntercom
   # Payload of the request to reply on behalf of an admin
   class AdminReplyConversationRequest
     include ReplyConversationRequest
+
     FIELDS = {
       message_type: 'message_type',
       type: 'type',
@@ -79,7 +80,7 @@ module OctridevIntercom
     COMMENT = 'comment'
     NOTE = 'note'
     QUICK_REPLY = 'quick_reply'
-    VALUES = ['comment', 'note', 'quick_reply'].freeze
+    VALUES = %w[comment note quick_reply].freeze
     def self.from_value(value)
       value
     end
@@ -165,7 +166,7 @@ module OctridevIntercom
   module AssignConversationRequestType
     ADMIN = 'admin'
     TEAM = 'team'
-    VALUES = ['admin', 'team'].freeze
+    VALUES = %w[admin team].freeze
     def self.from_value(value)
       value
     end
@@ -408,8 +409,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text of the chosen reply option.
@@ -438,6 +438,7 @@ module OctridevIntercom
   # Payload of the request to reply on behalf of a contact using their `email`
   class ContactReplyEmailRequest
     include ContactReplyConversationRequest
+
     FIELDS = {
       message_type: 'message_type',
       type: 'type',
@@ -525,8 +526,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text of the chosen reply option.
@@ -556,6 +556,7 @@ module OctridevIntercom
   # `intercom_user_id`
   class ContactReplyIntercomUserIdRequest
     include ContactReplyConversationRequest
+
     FIELDS = {
       message_type: 'message_type',
       type: 'type',
@@ -643,8 +644,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text of the chosen reply option.

@@ -53,7 +53,7 @@ module OctridevIntercom
     PRODUCT_DISCOVERY = 'product_discovery'
     ESCALATED_TO_SUPPORT = 'escalated_to_support'
     SPAM = 'spam'
-    VALUES = ['qualified', 'disqualified', 'product_discovery', 'escalated_to_support', 'spam'].freeze
+    VALUES = %w[qualified disqualified product_discovery escalated_to_support spam].freeze
     def self.from_value(value)
       value
     end

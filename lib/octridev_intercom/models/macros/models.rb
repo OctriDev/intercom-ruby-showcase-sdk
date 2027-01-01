@@ -83,7 +83,7 @@ module OctridevIntercom
   module MacroAvailableOnItem
     INBOX = 'inbox'
     MESSENGER = 'messenger'
-    VALUES = ['inbox', 'messenger'].freeze
+    VALUES = %w[inbox messenger].freeze
     def self.from_value(value)
       value
     end
@@ -100,7 +100,7 @@ module OctridevIntercom
   module MacroVisibleTo
     EVERYONE = 'everyone'
     SPECIFIC_TEAMS = 'specific_teams'
-    VALUES = ['everyone', 'specific_teams'].freeze
+    VALUES = %w[everyone specific_teams].freeze
     def self.from_value(value)
       value
     end
@@ -112,8 +112,7 @@ module OctridevIntercom
       starting_after: 'starting_after'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Base64-encoded cursor containing [updated_at, id] for
@@ -184,6 +183,7 @@ module OctridevIntercom
   # A paginated list of macros (saved replies) in the workspace.
   class MacroList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',

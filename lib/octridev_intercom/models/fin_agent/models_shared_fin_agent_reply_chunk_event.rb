@@ -165,7 +165,7 @@ module OctridevIntercom
     ESCALATED = 'escalated'
     RESOLVED = 'resolved'
     COMPLETE = 'complete'
-    VALUES = ['awaiting_user_reply', 'escalated', 'resolved', 'complete'].freeze
+    VALUES = %w[awaiting_user_reply escalated resolved complete].freeze
     def self.from_value(value)
       value
     end
@@ -180,8 +180,7 @@ module OctridevIntercom
       attributes: 'attributes'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the user. This value will be used to uniquely

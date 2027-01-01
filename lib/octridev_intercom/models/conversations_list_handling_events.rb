@@ -7,6 +7,7 @@ module OctridevIntercom
   # A list of handling events for a conversation
   class HandlingEventList
     include ::Enumerable
+
     FIELDS = {
       handling_events: 'handling_events'
     }.freeze
@@ -224,7 +225,7 @@ module OctridevIntercom
   module HitlEventDataApprovedDraftType
     ORIGINAL = 'original'
     REVISED = 'revised'
-    VALUES = ['original', 'revised'].freeze
+    VALUES = %w[original revised].freeze
     def self.from_value(value)
       value
     end
@@ -235,7 +236,7 @@ module OctridevIntercom
     CHAT = 'chat'
     VOICE = 'voice'
     UNKNOWN = 'unknown'
-    VALUES = ['email', 'chat', 'voice', 'unknown'].freeze
+    VALUES = %w[email chat voice unknown].freeze
     def self.from_value(value)
       value
     end
@@ -247,7 +248,7 @@ module OctridevIntercom
     TIMED_OUT_SENT = 'timed_out_sent'
     TIMED_OUT_ESCALATED = 'timed_out_escalated'
     SUPERSEDED = 'superseded'
-    VALUES = ['approved', 'taken_over', 'timed_out_sent', 'timed_out_escalated', 'superseded'].freeze
+    VALUES = %w[approved taken_over timed_out_sent timed_out_escalated superseded].freeze
     def self.from_value(value)
       value
     end
@@ -259,9 +260,9 @@ module OctridevIntercom
     FIN_TEAMMATE_INPUT_RECEIVED = 'fin_teammate_input_received'
     FIN_DRAFT_REVISED = 'fin_draft_revised'
     FIN_CONSULTATION_FINISHED = 'fin_consultation_finished'
-    VALUES = [
-      'fin_consultation_started', 'fin_draft_proposed', 'fin_teammate_input_received',
-      'fin_draft_revised', 'fin_consultation_finished'
+    VALUES = %w[
+      fin_consultation_started fin_draft_proposed fin_teammate_input_received
+      fin_draft_revised fin_consultation_finished
     ].freeze
     def self.from_value(value)
       value
@@ -271,6 +272,7 @@ module OctridevIntercom
   # A list of human-in-the-loop events for a conversation, oldest first.
   class HitlEventList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -378,8 +380,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text to display in this quick reply option.
@@ -495,6 +496,7 @@ module OctridevIntercom
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -585,6 +587,7 @@ module OctridevIntercom
   # A paginated list of side conversations for a conversation.
   class SideConversationList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       side_conversations: 'side_conversations',

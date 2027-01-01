@@ -46,8 +46,7 @@ module OctridevIntercom
       sales_agent: 'sales_agent'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Boolean] Toggle Fin AI Agent availability.
@@ -83,8 +82,7 @@ module OctridevIntercom
       remove_all: 'remove_all'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_Integer] Segment IDs to assign to the selected content.
@@ -125,8 +123,7 @@ module OctridevIntercom
       remove_tag_ids: 'remove_tag_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_Integer] Tag IDs to apply to the selected content.
@@ -232,8 +229,8 @@ module OctridevIntercom
     SET_AVAILABILITY = 'set_availability'
     SET_AUDIENCE = 'set_audience'
     UPDATE_TAGS = 'update_tags'
-    VALUES = [
-      'publish', 'unpublish', 'delete', 'set_availability', 'set_audience', 'update_tags'
+    VALUES = %w[
+      publish unpublish delete set_availability set_audience update_tags
     ].freeze
     def self.from_value(value)
       value
@@ -247,9 +244,9 @@ module OctridevIntercom
     EXTERNAL_CONTENT = 'external_content'
     FILE_SOURCE_CONTENT = 'file_source_content'
     INTERNAL_ARTICLE = 'internal_article'
-    VALUES = [
-      'article', 'article_content', 'content_snippet', 'external_content', 'file_source_content',
-      'internal_article'
+    VALUES = %w[
+      article article_content content_snippet external_content file_source_content
+      internal_article
     ].freeze
     def self.from_value(value)
       value
@@ -266,8 +263,7 @@ module OctridevIntercom
       status: 'status'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type, :status
@@ -346,6 +342,7 @@ module OctridevIntercom
   # `article_content` entry per locale.
   class ContentSearchArticleItem
     include ContentSearchResult
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -409,6 +406,7 @@ module OctridevIntercom
   # snippets, external pages, uploaded files, and internal articles.
   class ContentSearchDefaultItem
     include ContentSearchResult
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -452,7 +450,7 @@ module OctridevIntercom
     EXTERNAL_CONTENT = 'external_content'
     FILE_SOURCE_CONTENT = 'file_source_content'
     INTERNAL_ARTICLE = 'internal_article'
-    VALUES = ['content_snippet', 'external_content', 'file_source_content', 'internal_article'].freeze
+    VALUES = %w[content_snippet external_content file_source_content internal_article].freeze
     def self.from_value(value)
       return value if VALUES.include?(value)
 
@@ -517,6 +515,7 @@ module OctridevIntercom
   # A paginated list of Knowledge Hub content results matching a search query.
   class ContentSearchResponse
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       total_count: 'total_count',
@@ -598,6 +597,7 @@ module OctridevIntercom
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['type']]&.call
       return type.from_hash(hash) if type
 
@@ -617,8 +617,8 @@ module OctridevIntercom
     FILE_SOURCE_CONTENT = 'file_source_content'
     INTERNAL_ARTICLE = 'internal_article'
     ARTICLE = 'article'
-    VALUES = [
-      'snippet', 'external_content', 'file_source_content', 'internal_article', 'article'
+    VALUES = %w[
+      snippet external_content file_source_content internal_article article
     ].freeze
     def self.from_value(value)
       value
@@ -628,7 +628,7 @@ module OctridevIntercom
   module SearchContentCopilotState
     ON = 'on'
     OFF = 'off'
-    VALUES = ['on', 'off'].freeze
+    VALUES = %w[on off].freeze
     def self.from_value(value)
       value
     end
@@ -637,7 +637,7 @@ module OctridevIntercom
   module SearchContentFinSalesState
     ON = 'on'
     OFF = 'off'
-    VALUES = ['on', 'off'].freeze
+    VALUES = %w[on off].freeze
     def self.from_value(value)
       value
     end
@@ -646,7 +646,7 @@ module OctridevIntercom
   module SearchContentFinServiceState
     ON = 'on'
     OFF = 'off'
-    VALUES = ['on', 'off'].freeze
+    VALUES = %w[on off].freeze
     def self.from_value(value)
       value
     end
@@ -663,7 +663,7 @@ module OctridevIntercom
   module SearchContentState
     PUBLISHED = 'published'
     DRAFT = 'draft'
-    VALUES = ['published', 'draft'].freeze
+    VALUES = %w[published draft].freeze
     def self.from_value(value)
       value
     end
@@ -672,7 +672,7 @@ module OctridevIntercom
   module SearchContentTagOperator
     IN = 'IN'
     NIN = 'NIN'
-    VALUES = ['IN', 'NIN'].freeze
+    VALUES = %w[IN NIN].freeze
     def self.from_value(value)
       value
     end

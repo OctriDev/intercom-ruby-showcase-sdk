@@ -11,8 +11,7 @@ module OctridevIntercom
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[name].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the tag, which will be created if not found, or
@@ -46,8 +45,7 @@ module OctridevIntercom
       company_id: 'company_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Intercom defined id representing the company.
@@ -117,8 +115,7 @@ module OctridevIntercom
       tagged: 'tagged'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Intercom ID of the user.
@@ -150,8 +147,7 @@ module OctridevIntercom
       tagged: 'tagged'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Intercom ID of the company.
@@ -234,8 +230,7 @@ module OctridevIntercom
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Intercom defined id representing the user.
@@ -302,8 +297,7 @@ module OctridevIntercom
       untag: 'untag'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The Intercom defined id representing the company.

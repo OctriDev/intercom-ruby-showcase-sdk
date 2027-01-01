@@ -7,6 +7,7 @@ module OctridevIntercom
   # A list of Contact Objects
   class CompanyAttachedContacts
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -73,6 +74,7 @@ module OctridevIntercom
   # A list of Segment Objects
   class CompanyAttachedSegments
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -127,6 +129,7 @@ module OctridevIntercom
   # This will return a list of companies for the App.
   class CompanyList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',
@@ -195,6 +198,7 @@ module OctridevIntercom
   # can fetch, create, update and list companies.
   class CompanyScroll
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -348,7 +352,7 @@ module OctridevIntercom
   module CompanySearchRequestSortOrder
     ASCENDING = 'ascending'
     DESCENDING = 'descending'
-    VALUES = ['ascending', 'descending'].freeze
+    VALUES = %w[ascending descending].freeze
     def self.from_value(value)
       value
     end
@@ -375,8 +379,7 @@ module OctridevIntercom
       monthly_spend: 'monthly_spend'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the Company
@@ -486,8 +489,7 @@ module OctridevIntercom
       monthly_spend: 'monthly_spend'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the Company

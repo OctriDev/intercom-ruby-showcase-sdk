@@ -193,8 +193,8 @@ module OctridevIntercom
     ALL_LEADS = 'all_leads'
     ALL_VISITORS_AND_LEADS = 'all_visitors_and_leads'
     RESTRICTED = 'restricted'
-    VALUES = [
-      'everyone', 'all_users', 'all_visitors', 'all_leads', 'all_visitors_and_leads', 'restricted'
+    VALUES = %w[
+      everyone all_users all_visitors all_leads all_visitors_and_leads restricted
     ].freeze
     def self.from_value(value)
       value
@@ -204,7 +204,7 @@ module OctridevIntercom
   module ArticleState
     PUBLISHED = 'published'
     DRAFT = 'draft'
-    VALUES = ['published', 'draft'].freeze
+    VALUES = %w[published draft].freeze
     def self.from_value(value)
       value
     end
@@ -398,8 +398,8 @@ module OctridevIntercom
     ALL_LEADS = 'all_leads'
     ALL_VISITORS_AND_LEADS = 'all_visitors_and_leads'
     RESTRICTED = 'restricted'
-    VALUES = [
-      'everyone', 'all_users', 'all_visitors', 'all_leads', 'all_visitors_and_leads', 'restricted'
+    VALUES = %w[
+      everyone all_users all_visitors all_leads all_visitors_and_leads restricted
     ].freeze
     def self.from_value(value)
       value
@@ -409,7 +409,7 @@ module OctridevIntercom
   module ArticleListItemState
     PUBLISHED = 'published'
     DRAFT = 'draft'
-    VALUES = ['published', 'draft'].freeze
+    VALUES = %w[published draft].freeze
     def self.from_value(value)
       value
     end
@@ -551,7 +551,7 @@ module OctridevIntercom
   module ArticleSearchHighlightsHighlightedSummaryItemItemType
     HIGHLIGHT = 'highlight'
     PLAIN = 'plain'
-    VALUES = ['highlight', 'plain'].freeze
+    VALUES = %w[highlight plain].freeze
     def self.from_value(value)
       value
     end
@@ -560,7 +560,7 @@ module OctridevIntercom
   module ArticleSearchHighlightsHighlightedTitleItemType
     HIGHLIGHT = 'highlight'
     PLAIN = 'plain'
-    VALUES = ['highlight', 'plain'].freeze
+    VALUES = %w[highlight plain].freeze
     def self.from_value(value)
       value
     end

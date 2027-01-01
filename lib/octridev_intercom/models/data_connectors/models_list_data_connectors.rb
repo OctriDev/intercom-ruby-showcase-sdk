@@ -88,7 +88,7 @@ module OctridevIntercom
     PUT = 'put'
     DELETE = 'delete'
     PATCH = 'patch'
-    VALUES = ['get', 'post', 'put', 'delete', 'patch'].freeze
+    VALUES = %w[get post put delete patch].freeze
     def self.from_value(value)
       value
     end
@@ -97,7 +97,7 @@ module OctridevIntercom
   module DataConnectorState
     DRAFT = 'draft'
     LIVE = 'live'
-    VALUES = ['draft', 'live'].freeze
+    VALUES = %w[draft live].freeze
     def self.from_value(value)
       value
     end
@@ -117,8 +117,7 @@ module OctridevIntercom
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The header name.
@@ -512,7 +511,7 @@ module OctridevIntercom
     USERS = 'users'
     LEADS = 'leads'
     VISITORS = 'visitors'
-    VALUES = ['users', 'leads', 'visitors'].freeze
+    VALUES = %w[users leads visitors].freeze
     def self.from_value(value)
       value
     end
@@ -521,7 +520,7 @@ module OctridevIntercom
   module DataConnectorDetailConfigurationResponseType
     TEST_RESPONSE_TYPE = 'test_response_type'
     MOCK_RESPONSE_TYPE = 'mock_response_type'
-    VALUES = ['test_response_type', 'mock_response_type'].freeze
+    VALUES = %w[test_response_type mock_response_type].freeze
     def self.from_value(value)
       value
     end
@@ -532,7 +531,7 @@ module OctridevIntercom
     INTEGER = 'integer'
     DECIMAL = 'decimal'
     BOOLEAN = 'boolean'
-    VALUES = ['string', 'integer', 'decimal', 'boolean'].freeze
+    VALUES = %w[string integer decimal boolean].freeze
     def self.from_value(value)
       value
     end
@@ -542,7 +541,7 @@ module OctridevIntercom
     FULL_ACCESS = 'full_access'
     REDACTED_ACCESS = 'redacted_access'
     CODE_BLOCK_TRANSFORMATION = 'code_block_transformation'
-    VALUES = ['full_access', 'redacted_access', 'code_block_transformation'].freeze
+    VALUES = %w[full_access redacted_access code_block_transformation].freeze
     def self.from_value(value)
       value
     end
@@ -551,7 +550,7 @@ module OctridevIntercom
   module DataConnectorDetailExecutionType
     SERVER_SIDE = 'server_side'
     CLIENT_SIDE = 'client_side'
-    VALUES = ['server_side', 'client_side'].freeze
+    VALUES = %w[server_side client_side].freeze
     def self.from_value(value)
       value
     end
@@ -563,7 +562,7 @@ module OctridevIntercom
     PUT = 'put'
     DELETE = 'delete'
     PATCH = 'patch'
-    VALUES = ['get', 'post', 'put', 'delete', 'patch'].freeze
+    VALUES = %w[get post put delete patch].freeze
     def self.from_value(value)
       value
     end
@@ -572,7 +571,7 @@ module OctridevIntercom
   module DataConnectorDetailObjectMappingsItemAttributeMappingsItemMappingType
     PRIMITIVE_MAPPING = 'primitive_mapping'
     CONTEXT_MAPPING = 'context_mapping'
-    VALUES = ['primitive_mapping', 'context_mapping'].freeze
+    VALUES = %w[primitive_mapping context_mapping].freeze
     def self.from_value(value)
       value
     end
@@ -581,7 +580,7 @@ module OctridevIntercom
   module DataConnectorDetailObjectMappingsItemIntercomObjectType
     CONVERSATION = 'conversation'
     USER = 'user'
-    VALUES = ['conversation', 'user'].freeze
+    VALUES = %w[conversation user].freeze
     def self.from_value(value)
       value
     end
@@ -590,7 +589,7 @@ module OctridevIntercom
   module DataConnectorDetailObjectMappingsItemReferenceMappingsItemIntercomObjectType
     CONVERSATION = 'conversation'
     USER = 'user'
-    VALUES = ['conversation', 'user'].freeze
+    VALUES = %w[conversation user].freeze
     def self.from_value(value)
       value
     end
@@ -603,7 +602,7 @@ module OctridevIntercom
     DECIMAL = 'decimal'
     DATETIME = 'datetime'
     BOOLEAN = 'boolean'
-    VALUES = ['unknown', 'string', 'integer', 'decimal', 'datetime', 'boolean'].freeze
+    VALUES = %w[unknown string integer decimal datetime boolean].freeze
     def self.from_value(value)
       value
     end
@@ -612,7 +611,7 @@ module OctridevIntercom
   module DataConnectorDetailState
     DRAFT = 'draft'
     LIVE = 'live'
-    VALUES = ['draft', 'live'].freeze
+    VALUES = %w[draft live].freeze
     def self.from_value(value)
       value
     end

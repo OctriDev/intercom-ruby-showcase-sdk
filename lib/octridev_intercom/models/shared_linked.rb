@@ -51,7 +51,7 @@ module OctridevIntercom
     CUSTOMER = 'Customer'
     BACK_OFFICE = 'Back-office'
     TRACKER = 'Tracker'
-    VALUES = ['Customer', 'Back-office', 'Tracker'].freeze
+    VALUES = %w[Customer Back-office Tracker].freeze
     def self.from_value(value)
       value
     end
@@ -60,7 +60,7 @@ module OctridevIntercom
   module LinkedObjectType
     TICKET = 'ticket'
     CONVERSATION = 'conversation'
-    VALUES = ['ticket', 'conversation'].freeze
+    VALUES = %w[ticket conversation].freeze
     def self.from_value(value)
       value
     end

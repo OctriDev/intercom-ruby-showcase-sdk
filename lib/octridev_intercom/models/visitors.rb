@@ -12,8 +12,7 @@ module OctridevIntercom
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier for the contact which is given by
@@ -51,8 +50,7 @@ module OctridevIntercom
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier for the contact which is given by
@@ -137,8 +135,7 @@ module OctridevIntercom
       custom_attributes: 'custom_attributes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] A unique identified for the visitor which is given by
@@ -175,8 +172,7 @@ module OctridevIntercom
       image_url: 'image_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[image_url].freeze
 
     attr_reader :type
@@ -252,8 +248,7 @@ module OctridevIntercom
       timezone: 'timezone'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type

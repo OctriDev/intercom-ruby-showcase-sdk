@@ -11,8 +11,7 @@ module OctridevIntercom
           conversation_id: 'conversation_id'
         }.freeze
         REQUIRED_FIELDS = %i[conversation_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The unique identifier (given by Intercom) for the
@@ -43,8 +42,7 @@ module OctridevIntercom
           team_assignee_id: 'team_assignee_id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The ID of the admin to which the ticket is assigned. If not
@@ -156,8 +154,7 @@ module OctridevIntercom
           team_assignee_id: 'team_assignee_id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The ID of the admin to which the ticket is assigned. If not
@@ -276,8 +273,7 @@ module OctridevIntercom
           skip_notifications: 'skip_notifications'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Hash] The attributes set on the ticket.

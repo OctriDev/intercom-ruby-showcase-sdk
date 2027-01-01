@@ -63,7 +63,7 @@ module OctridevIntercom
   module SegmentPersonType
     CONTACT = 'contact'
     USER = 'user'
-    VALUES = ['contact', 'user'].freeze
+    VALUES = %w[contact user].freeze
     def self.from_value(value)
       value
     end

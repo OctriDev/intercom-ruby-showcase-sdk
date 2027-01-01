@@ -10,8 +10,7 @@ module OctridevIntercom
       unicode_emoticon: 'unicode_emoticon'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The reaction's position in the set.
@@ -174,8 +173,7 @@ module OctridevIntercom
       dismissed: 'dismissed'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] String representing the object's type. Always has the value

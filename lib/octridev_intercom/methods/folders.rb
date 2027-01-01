@@ -8,6 +8,7 @@ module OctridevIntercom
     module Folders
       class ListFoldersResponse
         include ::Enumerable
+
         FIELDS = {
           type: 'type',
           data: 'data',
@@ -69,8 +70,7 @@ module OctridevIntercom
           parent_folder_id: 'parent_folder_id'
         }.freeze
         REQUIRED_FIELDS = %i[name].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[parent_folder_id].freeze
 
         # @return [String] The name of the folder
@@ -141,8 +141,7 @@ module OctridevIntercom
           parent_folder_id: 'parent_folder_id'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[parent_folder_id].freeze
 
         # @return [String] The name of the folder

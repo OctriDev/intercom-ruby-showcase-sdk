@@ -57,7 +57,7 @@ module OctridevIntercom
   module CreateContentImportSourceRequestStatus
     ACTIVE = 'active'
     DEACTIVATED = 'deactivated'
-    VALUES = ['active', 'deactivated'].freeze
+    VALUES = %w[active deactivated].freeze
     def self.from_value(value)
       value
     end
@@ -215,7 +215,7 @@ module OctridevIntercom
   module UpdateContentImportSourceRequestStatus
     ACTIVE = 'active'
     DEACTIVATED = 'deactivated'
-    VALUES = ['active', 'deactivated'].freeze
+    VALUES = %w[active deactivated].freeze
     def self.from_value(value)
       value
     end
@@ -225,7 +225,7 @@ module OctridevIntercom
     API = 'api'
     AUTOMATED = 'automated'
     MANUAL = 'manual'
-    VALUES = ['api', 'automated', 'manual'].freeze
+    VALUES = %w[api automated manual].freeze
     def self.from_value(value)
       value
     end

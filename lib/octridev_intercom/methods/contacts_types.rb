@@ -12,8 +12,7 @@ module OctridevIntercom
           image_url: 'image_url'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[image_url].freeze
 
         # @return [String] The type of object
@@ -276,8 +275,7 @@ module OctridevIntercom
           image_url: 'image_url'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[image_url].freeze
 
         # @return [String] The type of object
@@ -540,8 +538,7 @@ module OctridevIntercom
           image_url: 'image_url'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[image_url].freeze
 
         # @return [String] The type of object

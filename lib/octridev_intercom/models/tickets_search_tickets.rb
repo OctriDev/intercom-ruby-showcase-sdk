@@ -73,8 +73,7 @@ module OctridevIntercom
       original: 'original'
     }.freeze
     REQUIRED_FIELDS = %i[original].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The locale code identifying the language the reply was
@@ -179,7 +178,7 @@ module OctridevIntercom
     NOTE = 'note'
     COMMENT = 'comment'
     QUICK_REPLY = 'quick_reply'
-    VALUES = ['note', 'comment', 'quick_reply'].freeze
+    VALUES = %w[note comment quick_reply].freeze
     def self.from_value(value)
       value
     end

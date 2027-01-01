@@ -19,8 +19,7 @@ module OctridevIntercom
       ai_sales_agent_availability: 'ai_sales_agent_availability'
     }.freeze
     REQUIRED_FIELDS = %i[title author_id owner_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[folder_id audience_ids].freeze
 
     # @return [String] The title of the article.
@@ -127,6 +126,7 @@ module OctridevIntercom
   # This will return a list of internal articles for the App.
   class InternalArticleList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',
@@ -206,8 +206,7 @@ module OctridevIntercom
       ai_sales_agent_availability: 'ai_sales_agent_availability'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[folder_id audience_ids].freeze
 
     # @return [String] The title of the article.

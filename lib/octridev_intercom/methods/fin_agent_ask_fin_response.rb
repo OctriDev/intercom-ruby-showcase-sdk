@@ -76,8 +76,7 @@ module OctridevIntercom
           attributes: 'attributes'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Hash] A hash of conversation attributes. Limit to 20 attributes.
@@ -336,8 +335,8 @@ module OctridevIntercom
         ESCALATED = 'escalated'
         RESOLVED = 'resolved'
         COMPLETE = 'complete'
-        VALUES = [
-          'thinking', 'replying', 'awaiting_user_reply', 'escalated', 'resolved', 'complete'
+        VALUES = %w[
+          thinking replying awaiting_user_reply escalated resolved complete
         ].freeze
         def self.from_value(value)
           value
@@ -359,8 +358,8 @@ module OctridevIntercom
         ESCALATED = 'escalated'
         RESOLVED = 'resolved'
         COMPLETE = 'complete'
-        VALUES = [
-          'thinking', 'replying', 'awaiting_user_reply', 'escalated', 'resolved', 'complete'
+        VALUES = %w[
+          thinking replying awaiting_user_reply escalated resolved complete
         ].freeze
         def self.from_value(value)
           value
@@ -373,7 +372,7 @@ module OctridevIntercom
         OK = 'ok'
         GOOD = 'good'
         AMAZING = 'amazing'
-        VALUES = ['terrible', 'bad', 'ok', 'good', 'amazing'].freeze
+        VALUES = %w[terrible bad ok good amazing].freeze
         def self.from_value(value)
           value
         end
@@ -385,7 +384,7 @@ module OctridevIntercom
         OK = 'ok'
         GOOD = 'good'
         AMAZING = 'amazing'
-        VALUES = ['terrible', 'bad', 'ok', 'good', 'amazing'].freeze
+        VALUES = %w[terrible bad ok good amazing].freeze
         def self.from_value(value)
           value
         end
@@ -398,8 +397,8 @@ module OctridevIntercom
         ESCALATED = 'escalated'
         RESOLVED = 'resolved'
         COMPLETE = 'complete'
-        VALUES = [
-          'thinking', 'replying', 'awaiting_user_reply', 'escalated', 'resolved', 'complete'
+        VALUES = %w[
+          thinking replying awaiting_user_reply escalated resolved complete
         ].freeze
         def self.from_value(value)
           value
@@ -419,7 +418,7 @@ module OctridevIntercom
         REPLYING = 'replying'
         RESOLVED = 'resolved'
         COMPLETE = 'complete'
-        VALUES = ['thinking', 'replying', 'resolved', 'complete'].freeze
+        VALUES = %w[thinking replying resolved complete].freeze
         def self.from_value(value)
           value
         end

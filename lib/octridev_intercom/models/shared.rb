@@ -12,8 +12,7 @@ module OctridevIntercom
       url: 'url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The addressable object type
@@ -48,8 +47,7 @@ module OctridevIntercom
       field: 'field'
     }.freeze
     REQUIRED_FIELDS = %i[code].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[message field].freeze
 
     # @return [String] A string indicating the kind of error, used to further
@@ -127,12 +125,12 @@ module OctridevIntercom
   # webhook topics.
   class CallSummary
     include EventDetails
+
     FIELDS = {
       call_id: 'call_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The id of the call the summary describes
@@ -322,8 +320,7 @@ module OctridevIntercom
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the reason.
@@ -352,6 +349,7 @@ module OctridevIntercom
   module CxScoreReasonList
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevIntercom::CxScoreReasonListItem.from_hash(item) }
     end
   end
@@ -360,6 +358,7 @@ module OctridevIntercom
     def self.from_hash(hash)
       return hash if hash.is_a?(::String)
       return hash if hash.is_a?(::Integer)
+
       raise SdkValidationError.new('Datetime', 'variant', "Could not deserialize Datetime from #{hash.inspect}")
     end
   end
@@ -394,8 +393,7 @@ module OctridevIntercom
       height: 'height'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :type
@@ -513,7 +511,7 @@ module OctridevIntercom
   module MergeHistoryItemSourceContactRole
     LEAD = 'lead'
     USER = 'user'
-    VALUES = ['lead', 'user'].freeze
+    VALUES = %w[lead user].freeze
     def self.from_value(value)
       value
     end
@@ -524,6 +522,7 @@ module OctridevIntercom
     include ContactSearchRequestQuery
     include SearchRequestQuery
     include CompanySearchRequestQuery
+
     FIELDS = {
       operator: 'operator',
       value: 'value'
@@ -562,7 +561,7 @@ module OctridevIntercom
   module MultipleFilterSearchRequestOperator
     AND = 'AND'
     OR = 'OR'
-    VALUES = ['AND', 'OR'].freeze
+    VALUES = %w[AND OR].freeze
     def self.from_value(value)
       value
     end
@@ -573,8 +572,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the workflow
@@ -604,8 +602,7 @@ module OctridevIntercom
       result: 'result'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Type of the workflow event initiated
@@ -635,6 +632,7 @@ module OctridevIntercom
   # operator_workflow_event .
   class OperatorWorkflowEvent
     include EventDetails
+
     FIELDS = {
       workflow: 'workflow',
       event: 'event'

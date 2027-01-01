@@ -20,8 +20,7 @@ module OctridevIntercom
       data: 'data'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[intercom_call_id intercom_conversation_id].freeze
 
     # @return [Integer] The unique identifier for the external reference
@@ -72,6 +71,7 @@ module OctridevIntercom
   # A paginated list of calls.
   class CallList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -174,7 +174,7 @@ module OctridevIntercom
     FIVE9 = 'five9'
     ZOOM_PHONE = 'zoom_phone'
     AWS_CONNECT = 'aws_connect'
-    VALUES = ['five9', 'zoom_phone', 'aws_connect'].freeze
+    VALUES = %w[five9 zoom_phone aws_connect].freeze
     def self.from_value(value)
       value
     end

@@ -7,6 +7,7 @@ module OctridevIntercom
   module TicketCustomAttributes
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
@@ -60,7 +61,7 @@ module OctridevIntercom
     BOT = 'bot'
     TEAM = 'team'
     USER = 'user'
-    VALUES = ['admin', 'bot', 'team', 'user'].freeze
+    VALUES = %w[admin bot team user].freeze
     def self.from_value(value)
       value
     end
@@ -119,6 +120,7 @@ module OctridevIntercom
   module TicketRequestCustomAttributes
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
@@ -146,8 +148,7 @@ module OctridevIntercom
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] String representing the object's type. Always has the value

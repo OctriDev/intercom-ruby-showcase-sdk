@@ -12,8 +12,7 @@ module OctridevIntercom
           admin_id: 'admin_id'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The text of the note.
@@ -46,8 +45,7 @@ module OctridevIntercom
           admin_id: 'admin_id'
         }.freeze
         REQUIRED_FIELDS = %i[body].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The text of the note.

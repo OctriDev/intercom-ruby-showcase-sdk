@@ -14,8 +14,7 @@ module OctridevIntercom
           end_time: 'end_time'
         }.freeze
         REQUIRED_FIELDS = %i[dataset_id attribute_ids start_time end_time].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :dataset_id, :attribute_ids, :start_time, :end_time
@@ -46,8 +45,7 @@ module OctridevIntercom
           download_expires_at: 'download_expires_at'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :job_identifier, :status, :download_url, :download_expires_at
@@ -78,8 +76,7 @@ module OctridevIntercom
           download_expires_at: 'download_expires_at'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :job_identifier, :status, :download_url, :download_expires_at
@@ -109,8 +106,7 @@ module OctridevIntercom
           name: 'name'
         }.freeze
         REQUIRED_FIELDS = [].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         attr_reader :name
@@ -181,6 +177,7 @@ module OctridevIntercom
 
       class ListGetDatasetsResponse
         include ::Enumerable
+
         FIELDS = {
           type: 'type',
           data: 'data'

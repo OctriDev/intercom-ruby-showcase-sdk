@@ -55,9 +55,9 @@ module OctridevIntercom
     CONTENT_SNIPPET = 'content_snippet'
     WORKFLOW_CONNECTOR_ACTION = 'workflow_connector_action'
     INTERNAL_ARTICLE = 'internal_article'
-    VALUES = [
-      'file', 'article', 'external_content', 'content_snippet', 'workflow_connector_action',
-      'internal_article'
+    VALUES = %w[
+      file article external_content content_snippet workflow_connector_action
+      internal_article
     ].freeze
     def self.from_value(value)
       value

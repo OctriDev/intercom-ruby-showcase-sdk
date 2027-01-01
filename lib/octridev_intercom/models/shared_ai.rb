@@ -10,8 +10,7 @@ module OctridevIntercom
       reason: 'reason'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Why the one-time passcode email could not verify the
@@ -122,6 +121,7 @@ module OctridevIntercom
   # described here.
   class AiAgentEventOtpEmailVerificationFailed
     include EventDetails
+
     FIELDS = {
       event: 'event'
     }.freeze
@@ -162,8 +162,7 @@ module OctridevIntercom
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[subtopic_name id].freeze
 
     # @return [String] The name of the topic.
@@ -194,6 +193,7 @@ module OctridevIntercom
   module AiTopicSubtopicList
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.map { |item| ::OctridevIntercom::AiTopicSubtopicListItem.from_hash(item) }
     end
   end

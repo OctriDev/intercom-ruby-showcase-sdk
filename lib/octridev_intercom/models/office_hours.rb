@@ -62,7 +62,7 @@ module OctridevIntercom
   module CreateOfficeHoursExceptionRequestRequestExceptionType
     CLOSED = 'closed'
     CUSTOM_HOURS = 'custom_hours'
-    VALUES = ['closed', 'custom_hours'].freeze
+    VALUES = %w[closed custom_hours].freeze
     def self.from_value(value)
       value
     end
@@ -112,6 +112,7 @@ module OctridevIntercom
   # A list of office hours exceptions.
   class OfficeHoursExceptionList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -156,6 +157,7 @@ module OctridevIntercom
   # A list of office hours schedules.
   class OfficeHoursScheduleList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -255,7 +257,7 @@ module OctridevIntercom
   module UpdateOfficeHoursExceptionRequestRequestExceptionType
     CLOSED = 'closed'
     CUSTOM_HOURS = 'custom_hours'
-    VALUES = ['closed', 'custom_hours'].freeze
+    VALUES = %w[closed custom_hours].freeze
     def self.from_value(value)
       value
     end

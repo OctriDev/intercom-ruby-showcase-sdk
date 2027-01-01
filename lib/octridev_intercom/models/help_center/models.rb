@@ -105,8 +105,7 @@ module OctridevIntercom
       locales: 'locales'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[custom_domain].freeze
 
     # @return [String] The unique identifier for the Help Center which is given by
@@ -157,6 +156,7 @@ module OctridevIntercom
   # A list of Help Centers belonging to the App
   class HelpCenterList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -281,7 +281,7 @@ module OctridevIntercom
   module HelpCenterRedirectTargetType
     ARTICLE = 'article'
     COLLECTION = 'collection'
-    VALUES = ['article', 'collection'].freeze
+    VALUES = %w[article collection].freeze
     def self.from_value(value)
       value
     end

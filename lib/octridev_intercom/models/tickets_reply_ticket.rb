@@ -10,8 +10,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text to display in this quick reply option.
@@ -42,6 +41,7 @@ module OctridevIntercom
   # Payload of the request to reply on behalf of an admin
   class AdminReplyTicketRequest
     include CreateTicketReplyWithCommentRequest
+
     FIELDS = {
       message_type: 'message_type',
       type: 'type',
@@ -121,7 +121,7 @@ module OctridevIntercom
     COMMENT = 'comment'
     NOTE = 'note'
     QUICK_REPLY = 'quick_reply'
-    VALUES = ['comment', 'note', 'quick_reply'].freeze
+    VALUES = %w[comment note quick_reply].freeze
     def self.from_value(value)
       value
     end
@@ -143,8 +143,7 @@ module OctridevIntercom
       ticket_attributes: 'ticket_attributes'
     }.freeze
     REQUIRED_FIELDS = %i[ticket_type_id ticket_state_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the new ticket type. Must be in the same category
@@ -181,8 +180,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text of the chosen reply option.
@@ -211,6 +209,7 @@ module OctridevIntercom
   # Payload of the request to reply on behalf of a contact using their `email`
   class ContactReplyTicketEmailRequest
     include ContactReplyTicketRequest
+
     FIELDS = {
       message_type: 'message_type',
       type: 'type',
@@ -291,8 +290,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text of the chosen reply option.
@@ -322,6 +320,7 @@ module OctridevIntercom
   # `intercom_user_id`
   class ContactReplyTicketIntercomUserIdRequest
     include ContactReplyTicketRequest
+
     FIELDS = {
       message_type: 'message_type',
       type: 'type',
@@ -413,8 +412,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text of the chosen reply option.
@@ -443,6 +441,7 @@ module OctridevIntercom
   # Payload of the request to reply on behalf of a contact using their `user_id`
   class ContactReplyTicketUserIdRequest
     include ContactReplyTicketRequest
+
     FIELDS = {
       message_type: 'message_type',
       type: 'type',
@@ -522,8 +521,7 @@ module OctridevIntercom
       id: 'id'
     }.freeze
     REQUIRED_FIELDS = %i[id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The identifier for the contact as given by Intercom.
@@ -552,8 +550,7 @@ module OctridevIntercom
       external_id: 'external_id'
     }.freeze
     REQUIRED_FIELDS = %i[external_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The external_id you have defined for the contact who is
@@ -583,8 +580,7 @@ module OctridevIntercom
       email: 'email'
     }.freeze
     REQUIRED_FIELDS = %i[email].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The email you have defined for the contact who is being

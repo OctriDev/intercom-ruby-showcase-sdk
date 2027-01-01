@@ -57,7 +57,7 @@ module OctridevIntercom
     CUSTOMER = 'Customer'
     BACK_OFFICE = 'Back-office'
     TRACKER = 'Tracker'
-    VALUES = ['Customer', 'Back-office', 'Tracker'].freeze
+    VALUES = %w[Customer Back-office Tracker].freeze
     def self.from_value(value)
       value
     end
@@ -66,6 +66,7 @@ module OctridevIntercom
   # A list of ticket types associated with a given workspace.
   class TicketTypeList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -164,7 +165,7 @@ module OctridevIntercom
     CUSTOMER = 'Customer'
     BACK_OFFICE = 'Back-office'
     TRACKER = 'Tracker'
-    VALUES = ['Customer', 'Back-office', 'Tracker'].freeze
+    VALUES = %w[Customer Back-office Tracker].freeze
     def self.from_value(value)
       value
     end

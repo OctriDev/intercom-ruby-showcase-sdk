@@ -7,6 +7,7 @@ module OctridevIntercom
   # This will return a list of Collections for the App.
   class CollectionList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',
@@ -173,7 +174,7 @@ module OctridevIntercom
   module CreateHelpCenterRedirectRequestTargetType
     ARTICLE = 'article'
     COLLECTION = 'collection'
-    VALUES = ['article', 'collection'].freeze
+    VALUES = %w[article collection].freeze
     def self.from_value(value)
       value
     end
@@ -602,6 +603,7 @@ module OctridevIntercom
   # This will return a list of redirects for the help center.
   class HelpCenterRedirectList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',

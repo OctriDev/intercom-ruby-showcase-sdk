@@ -244,7 +244,7 @@ module OctridevIntercom
     MEDIUM = 'medium'
     HIGH = 'high'
     URGENT = 'urgent'
-    VALUES = ['none', 'low', 'medium', 'high', 'urgent'].freeze
+    VALUES = %w[none low medium high urgent].freeze
     def self.from_value(value)
       value
     end
@@ -254,7 +254,7 @@ module OctridevIntercom
     OPEN = 'open'
     CLOSED = 'closed'
     SNOOZED = 'snoozed'
-    VALUES = ['open', 'closed', 'snoozed'].freeze
+    VALUES = %w[open closed snoozed].freeze
     def self.from_value(value)
       value
     end
@@ -490,7 +490,7 @@ module OctridevIntercom
     MEDIUM = 'medium'
     HIGH = 'high'
     URGENT = 'urgent'
-    VALUES = ['none', 'low', 'medium', 'high', 'urgent'].freeze
+    VALUES = %w[none low medium high urgent].freeze
     def self.from_value(value)
       value
     end
@@ -500,7 +500,7 @@ module OctridevIntercom
     OPEN = 'open'
     CLOSED = 'closed'
     SNOOZED = 'snoozed'
-    VALUES = ['open', 'closed', 'snoozed'].freeze
+    VALUES = %w[open closed snoozed].freeze
     def self.from_value(value)
       value
     end
@@ -519,8 +519,7 @@ module OctridevIntercom
       evaluated_at: 'evaluated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[monitor_name monitor_type explanation evaluated_at].freeze
 
     # @return [String] The unique identifier of the monitor that produced this
@@ -687,8 +686,8 @@ module OctridevIntercom
     NEEDS_FIX = 'needs_fix'
     WONT_FIX = 'wont_fix'
     FIX_COMPLETE = 'fix_complete'
-    VALUES = [
-      'unreviewed', 'submitted', 'passed_review', 'needs_fix', 'wont_fix', 'fix_complete'
+    VALUES = %w[
+      unreviewed submitted passed_review needs_fix wont_fix fix_complete
     ].freeze
     def self.from_value(value)
       value

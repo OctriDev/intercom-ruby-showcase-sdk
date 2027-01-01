@@ -10,8 +10,7 @@ module OctridevIntercom
       uuid: 'uuid'
     }.freeze
     REQUIRED_FIELDS = %i[text uuid].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The text of the chosen reply option.

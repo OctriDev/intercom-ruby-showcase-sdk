@@ -44,6 +44,7 @@ module OctridevIntercom
   # part type custom_action_finished .
   class CustomActionFinished
     include EventDetails
+
     FIELDS = {
       action: 'action'
     }.freeze
@@ -78,7 +79,7 @@ module OctridevIntercom
   module CustomActionFinishedActionResult
     SUCCESS = 'success'
     FAILED = 'failed'
-    VALUES = ['success', 'failed'].freeze
+    VALUES = %w[success failed].freeze
     def self.from_value(value)
       value
     end
@@ -89,8 +90,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Name of the action
@@ -118,6 +118,7 @@ module OctridevIntercom
   # conversation part type custom_action_started .
   class CustomActionStarted
     include EventDetails
+
     FIELDS = {
       action: 'action'
     }.freeze
@@ -152,6 +153,7 @@ module OctridevIntercom
   module CustomAttributes
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end
@@ -159,6 +161,7 @@ module OctridevIntercom
   module CustomAttributesRequest
     def self.from_hash(value)
       return nil if value.nil?
+
       value&.transform_values { |item| item }
     end
   end

@@ -82,7 +82,7 @@ module OctridevIntercom
   module AiAgentLastAnswerType
     AI_ANSWER = 'ai_answer'
     CUSTOM_ANSWER = 'custom_answer'
-    VALUES = ['ai_answer', 'custom_answer'].freeze
+    VALUES = %w[ai_answer custom_answer].freeze
     def self.from_value(value)
       value
     end
@@ -94,9 +94,9 @@ module OctridevIntercom
     ESCALATED = 'escalated'
     NEGATIVE_FEEDBACK = 'negative_feedback'
     PROCEDURE_HANDOFF = 'procedure_handoff'
-    VALUES = [
-      'assumed_resolution', 'confirmed_resolution', 'escalated', 'negative_feedback',
-      'procedure_handoff'
+    VALUES = %w[
+      assumed_resolution confirmed_resolution escalated negative_feedback
+      procedure_handoff
     ].freeze
     def self.from_value(value)
       value
@@ -109,8 +109,8 @@ module OctridevIntercom
     WORKFLOW = 'workflow'
     WORKFLOW_PREVIEW = 'workflow_preview'
     FIN_PREVIEW = 'fin_preview'
-    VALUES = [
-      'essentials_plan_setup', 'profile', 'workflow', 'workflow_preview', 'fin_preview'
+    VALUES = %w[
+      essentials_plan_setup profile workflow workflow_preview fin_preview
     ].freeze
     def self.from_value(value)
       value

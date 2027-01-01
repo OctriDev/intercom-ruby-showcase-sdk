@@ -13,8 +13,7 @@ module OctridevIntercom
           away_status_reason_id: 'away_status_reason_id'
         }.freeze
         REQUIRED_FIELDS = %i[away_mode_enabled away_mode_reassign].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Boolean] Set to "true" to change the status of the admin to away.
@@ -52,8 +51,7 @@ module OctridevIntercom
           per_page: 'per_page'
         }.freeze
         REQUIRED_FIELDS = %i[created_at_after].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [Integer] The start date that you request data for. It must be

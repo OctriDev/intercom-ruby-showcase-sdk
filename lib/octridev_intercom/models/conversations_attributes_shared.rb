@@ -84,8 +84,8 @@ module OctridevIntercom
     DATETIME = 'datetime'
     RELATIONSHIP = 'relationship'
     FILES = 'files'
-    VALUES = [
-      'string', 'integer', 'list', 'decimal', 'boolean', 'datetime', 'relationship', 'files'
+    VALUES = %w[
+      string integer list decimal boolean datetime relationship files
     ].freeze
     def self.from_value(value)
       return value if VALUES.include?(value)
@@ -108,6 +108,7 @@ module OctridevIntercom
 
   class ConversationAttributeBooleanType
     include ConversationAttribute
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -191,6 +192,7 @@ module OctridevIntercom
 
   class ConversationAttributeDatetimeType
     include ConversationAttribute
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -274,6 +276,7 @@ module OctridevIntercom
 
   class ConversationAttributeDecimalType
     include ConversationAttribute
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -357,6 +360,7 @@ module OctridevIntercom
 
   class ConversationAttributeFilesType
     include ConversationAttribute
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -440,6 +444,7 @@ module OctridevIntercom
 
   class ConversationAttributeIntegerType
     include ConversationAttribute
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -524,6 +529,7 @@ module OctridevIntercom
   # A list of all conversation attributes belonging to a workspace.
   class ConversationAttributeList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -577,6 +583,7 @@ module OctridevIntercom
 
   class ConversationAttributeListType
     include ConversationAttribute
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -674,8 +681,7 @@ module OctridevIntercom
       archived: 'archived'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique UUID identifier for this option. Use this value

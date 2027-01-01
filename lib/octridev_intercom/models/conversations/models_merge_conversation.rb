@@ -54,8 +54,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[name].freeze
 
     # @return [String] The name of the reason. Null if the reason's name could not
@@ -230,7 +229,7 @@ module OctridevIntercom
   module ConversationScorecardNoteAuthorType
     AI = 'ai'
     ADMIN = 'admin'
-    VALUES = ['ai', 'admin'].freeze
+    VALUES = %w[ai admin].freeze
     def self.from_value(value)
       value
     end
@@ -280,7 +279,7 @@ module OctridevIntercom
   module ConversationScorecardReviewedTeammateType
     AI = 'ai'
     ADMIN = 'admin'
-    VALUES = ['ai', 'admin'].freeze
+    VALUES = %w[ai admin].freeze
     def self.from_value(value)
       value
     end
@@ -330,7 +329,7 @@ module OctridevIntercom
   module ConversationScorecardReviewerType
     AI = 'ai'
     ADMIN = 'admin'
-    VALUES = ['ai', 'admin'].freeze
+    VALUES = %w[ai admin].freeze
     def self.from_value(value)
       value
     end
@@ -381,7 +380,7 @@ module OctridevIntercom
   module ConversationScorecardRevisedByType
     AI = 'ai'
     ADMIN = 'admin'
-    VALUES = ['ai', 'admin'].freeze
+    VALUES = %w[ai admin].freeze
     def self.from_value(value)
       value
     end
@@ -432,7 +431,7 @@ module OctridevIntercom
   module ConversationScorecardSubmittedByType
     AI = 'ai'
     ADMIN = 'admin'
-    VALUES = ['ai', 'admin'].freeze
+    VALUES = %w[ai admin].freeze
     def self.from_value(value)
       value
     end
@@ -444,8 +443,7 @@ module OctridevIntercom
       merge_into_conversation_id: 'merge_into_conversation_id'
     }.freeze
     REQUIRED_FIELDS = %i[merge_into_conversation_id].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The ID of the primary (target) conversation to merge into.

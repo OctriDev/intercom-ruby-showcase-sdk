@@ -61,7 +61,7 @@ module OctridevIntercom
   module CreateOfficeHoursExceptionRequestExceptionType
     CLOSED = 'closed'
     CUSTOM_HOURS = 'custom_hours'
-    VALUES = ['closed', 'custom_hours'].freeze
+    VALUES = %w[closed custom_hours].freeze
     def self.from_value(value)
       value
     end

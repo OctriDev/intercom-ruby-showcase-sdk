@@ -7,14 +7,14 @@ module OctridevIntercom
   # IP allowlist settings for the workspace.
   class IpAllowlist
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       enabled: 'enabled',
       ip_allowlist: 'ip_allowlist'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] String representing the object's type. Always has the value

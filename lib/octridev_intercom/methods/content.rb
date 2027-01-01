@@ -193,9 +193,10 @@ module OctridevIntercom
             created_at_before: created_at_before
           ).merge(
             query_of_search_content_from_updated_at_after(
-            updated_at_after: updated_at_after,
-            updated_at_before: updated_at_before
-          )),
+              updated_at_after: updated_at_after,
+              updated_at_before: updated_at_before
+            )
+          ),
           return_type: ::OctridevIntercom::ContentSearchResponse,
           decoder: :json,
           operation_id: 'search_content',

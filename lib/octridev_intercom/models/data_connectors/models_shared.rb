@@ -119,12 +119,12 @@ module OctridevIntercom
       'non_fin_standalone_action_identity_verification_error'
     REQUEST_VALIDATION_ERROR = 'request_validation_error'
     CLIENT_SIDE_ACTION_ERROR = 'client_side_action_error'
-    VALUES = [
-      'request_configuration_error', 'faraday_error', '3rd_party_error', 'response_mapping_error',
-      'token_refresh_error', 'fin_action_response_formatting_error',
-      'fin_action_identity_verification_error', 'email_verification_error',
-      'non_fin_standalone_action_identity_verification_error', 'request_validation_error',
-      'client_side_action_error'
+    VALUES = %w[
+      request_configuration_error faraday_error 3rd_party_error response_mapping_error
+      token_refresh_error fin_action_response_formatting_error
+      fin_action_identity_verification_error email_verification_error
+      non_fin_standalone_action_identity_verification_error request_validation_error
+      client_side_action_error
     ].freeze
     def self.from_value(value)
       value
@@ -137,7 +137,7 @@ module OctridevIntercom
     PUT = 'put'
     DELETE = 'delete'
     PATCH = 'patch'
-    VALUES = ['get', 'post', 'put', 'delete', 'patch'].freeze
+    VALUES = %w[get post put delete patch].freeze
     def self.from_value(value)
       value
     end
@@ -153,9 +153,9 @@ module OctridevIntercom
     TRIGGERABLE_CUSTOM_BOT = 'triggerable_custom_bot'
     INBOX = 'inbox'
     FIN = 'fin'
-    VALUES = [
-      'custom_bot', 'inbound_custom_bot', 'button_custom_bot', 'answer', 'workflow', 'saved_reply',
-      'triggerable_custom_bot', 'inbox', 'fin'
+    VALUES = %w[
+      custom_bot inbound_custom_bot button_custom_bot answer workflow saved_reply
+      triggerable_custom_bot inbox fin
     ].freeze
     def self.from_value(value)
       value
@@ -177,8 +177,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier of the teammate.
@@ -210,8 +209,7 @@ module OctridevIntercom
       value: 'value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :name
@@ -245,8 +243,7 @@ module OctridevIntercom
       default_value: 'default_value'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description default_value].freeze
 
     attr_reader :name, :type, :description, :required, :default_value
@@ -277,8 +274,7 @@ module OctridevIntercom
       redacted: 'redacted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[example_value].freeze
 
     attr_reader :path, :type, :example_value, :redacted
@@ -308,8 +304,7 @@ module OctridevIntercom
       mapping_type: 'mapping_type'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :response_attribute_path, :intercom_attribute_identifier, :mapping_type
@@ -338,8 +333,7 @@ module OctridevIntercom
       intercom_attribute_identifier: 'intercom_attribute_identifier'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     attr_reader :intercom_object_type, :intercom_attribute_identifier
@@ -603,7 +597,7 @@ module OctridevIntercom
     PAUSED = 'paused'
     DRAFT = 'draft'
     PREVIOUSLY_LIVE = 'previously_live'
-    VALUES = ['live', 'paused', 'draft', 'previously_live'].freeze
+    VALUES = %w[live paused draft previously_live].freeze
     def self.from_value(value)
       value
     end

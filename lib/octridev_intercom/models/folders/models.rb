@@ -17,8 +17,7 @@ module OctridevIntercom
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[description emoji parent_folder_id].freeze
 
     # @return [Integer] The unique identifier for the folder

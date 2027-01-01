@@ -10,8 +10,7 @@ module OctridevIntercom
       image_url: 'image_url'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[image_url].freeze
 
     # @return [String] The type of object
@@ -384,7 +383,7 @@ module OctridevIntercom
     RUNNING = 'running'
     COMPLETED = 'completed'
     COMPLETED_WITH_ERRORS = 'completed_with_errors'
-    VALUES = ['pending', 'running', 'completed', 'completed_with_errors'].freeze
+    VALUES = %w[pending running completed completed_with_errors].freeze
     def self.from_value(value)
       value
     end
@@ -395,7 +394,7 @@ module OctridevIntercom
     RUNNING = 'running'
     COMPLETED = 'completed'
     COMPLETED_WITH_ERRORS = 'completed_with_errors'
-    VALUES = ['pending', 'running', 'completed', 'completed_with_errors'].freeze
+    VALUES = %w[pending running completed completed_with_errors].freeze
     def self.from_value(value)
       value
     end

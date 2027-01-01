@@ -73,8 +73,10 @@ module OctridevIntercom
             )
             items = SdkClient.page_value(page, :data) || []
             break if items.empty?
+
             items.each { |item| y << item }
             break if page.total_pages && page_number >= page.total_pages
+
             page_number += 1
           end
         end
@@ -99,11 +101,13 @@ module OctridevIntercom
             )
             items = SdkClient.page_value(page, :data) || []
             break if items.empty?
+
             next_page_number = page_number + 1
             has_more = !next_page_number.nil? && next_page_number != page_number
             has_more &&= page.total_pages.nil? || next_page_number <= page.total_pages
             y << ListAudiencesPage.new(data: page, items: items, has_more: has_more)
             break unless has_more
+
             page_number = next_page_number
           end
         end

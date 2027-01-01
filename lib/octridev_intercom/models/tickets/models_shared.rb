@@ -133,7 +133,7 @@ module OctridevIntercom
     CUSTOMER = 'Customer'
     BACK_OFFICE = 'Back-office'
     TRACKER = 'Tracker'
-    VALUES = ['Customer', 'Back-office', 'Tracker'].freeze
+    VALUES = %w[Customer Back-office Tracker].freeze
     def self.from_value(value)
       value
     end
@@ -205,8 +205,7 @@ module OctridevIntercom
       original: 'original'
     }.freeze
     REQUIRED_FIELDS = %i[original].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The locale code identifying the language the reply was
@@ -483,7 +482,7 @@ module OctridevIntercom
     IN_PROGRESS = 'in_progress'
     WAITING_ON_CUSTOMER = 'waiting_on_customer'
     RESOLVED = 'resolved'
-    VALUES = ['submitted', 'in_progress', 'waiting_on_customer', 'resolved'].freeze
+    VALUES = %w[submitted in_progress waiting_on_customer resolved].freeze
     def self.from_value(value)
       value
     end
@@ -494,7 +493,7 @@ module OctridevIntercom
     IN_PROGRESS = 'in_progress'
     WAITING_ON_CUSTOMER = 'waiting_on_customer'
     RESOLVED = 'resolved'
-    VALUES = ['submitted', 'in_progress', 'waiting_on_customer', 'resolved'].freeze
+    VALUES = %w[submitted in_progress waiting_on_customer resolved].freeze
     def self.from_value(value)
       value
     end
@@ -570,7 +569,7 @@ module OctridevIntercom
     IN_PROGRESS = 'in_progress'
     WAITING_ON_CUSTOMER = 'waiting_on_customer'
     RESOLVED = 'resolved'
-    VALUES = ['submitted', 'in_progress', 'waiting_on_customer', 'resolved'].freeze
+    VALUES = %w[submitted in_progress waiting_on_customer resolved].freeze
     def self.from_value(value)
       value
     end
@@ -679,7 +678,7 @@ module OctridevIntercom
     IN_PROGRESS = 'in_progress'
     WAITING_ON_CUSTOMER = 'waiting_on_customer'
     RESOLVED = 'resolved'
-    VALUES = ['submitted', 'in_progress', 'waiting_on_customer', 'resolved'].freeze
+    VALUES = %w[submitted in_progress waiting_on_customer resolved].freeze
     def self.from_value(value)
       value
     end

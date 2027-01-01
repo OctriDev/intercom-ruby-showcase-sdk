@@ -277,6 +277,7 @@ module OctridevIntercom
   # A paginated list of versions of an article.
   class ArticleVersionList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       pages: 'pages',
@@ -469,7 +470,7 @@ module OctridevIntercom
   module CreateArticleRequestRequestState
     PUBLISHED = 'published'
     DRAFT = 'draft'
-    VALUES = ['published', 'draft'].freeze
+    VALUES = %w[published draft].freeze
     def self.from_value(value)
       value
     end
@@ -533,8 +534,7 @@ module OctridevIntercom
       locales: 'locales'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Array_of_String] The locales whose staged drafts should be

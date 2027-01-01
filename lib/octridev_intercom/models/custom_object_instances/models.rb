@@ -21,8 +21,7 @@ module OctridevIntercom
       custom_attributes: 'custom_attributes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[external_created_at external_updated_at].freeze
 
     # @return [String] The Intercom defined id representing the custom object

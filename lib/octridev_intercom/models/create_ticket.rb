@@ -16,8 +16,7 @@ module OctridevIntercom
       team_assignee_id: 'team_assignee_id'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The ID of the admin to which the ticket is assigned. If not

@@ -13,8 +13,7 @@ module OctridevIntercom
       custom_attributes: 'custom_attributes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[external_created_at external_updated_at custom_attributes].freeze
 
     # @return [String] A unique identifier for the Custom Object instance in the
@@ -57,8 +56,7 @@ module OctridevIntercom
       deleted: 'deleted'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The unique identifier of the Custom Object type that

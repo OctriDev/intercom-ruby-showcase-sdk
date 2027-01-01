@@ -11,8 +11,7 @@ module OctridevIntercom
           id: 'id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The unique identifier for the tag which is given by
@@ -43,8 +42,7 @@ module OctridevIntercom
           admin_id: 'admin_id'
         }.freeze
         REQUIRED_FIELDS = %i[id admin_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The unique identifier for the tag which is given by
@@ -77,8 +75,7 @@ module OctridevIntercom
           admin_id: 'admin_id'
         }.freeze
         REQUIRED_FIELDS = %i[admin_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The unique identifier for the admin which is given by
@@ -109,8 +106,7 @@ module OctridevIntercom
           admin_id: 'admin_id'
         }.freeze
         REQUIRED_FIELDS = %i[id admin_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The unique identifier for the tag which is given by
@@ -143,8 +139,7 @@ module OctridevIntercom
           admin_id: 'admin_id'
         }.freeze
         REQUIRED_FIELDS = %i[admin_id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The unique identifier for the admin which is given by

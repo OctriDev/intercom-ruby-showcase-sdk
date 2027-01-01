@@ -78,7 +78,7 @@ module OctridevIntercom
   module DynamicContentContentType
     INLINE = 'inline'
     BLOCK = 'block'
-    VALUES = ['inline', 'block'].freeze
+    VALUES = %w[inline block].freeze
     def self.from_value(value)
       value
     end
@@ -98,8 +98,7 @@ module OctridevIntercom
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[brand_id text_content json_blocks].freeze
 
     # @return [String] String representing the object's type. Always has the value

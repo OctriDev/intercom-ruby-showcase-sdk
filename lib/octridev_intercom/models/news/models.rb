@@ -9,6 +9,7 @@ module OctridevIntercom
   # article to set up your newsfeeds in Intercom.
   class Newsfeed
     include PaginatedResponseDataItem
+
     FIELDS = {
       id: 'id',
       type: 'type',
@@ -72,8 +73,7 @@ module OctridevIntercom
       published_at: 'published_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Integer] The unique identifier for the newsfeed which is given by
@@ -108,6 +108,7 @@ module OctridevIntercom
   # updates, company news, promotions, events and more with your customers.
   class NewsItem
     include PaginatedResponseDataItem
+
     FIELDS = {
       type: 'type',
       id: 'id',
@@ -196,7 +197,7 @@ module OctridevIntercom
   module NewsItemState
     DRAFT = 'draft'
     LIVE = 'live'
-    VALUES = ['draft', 'live'].freeze
+    VALUES = %w[draft live].freeze
     def self.from_value(value)
       value
     end

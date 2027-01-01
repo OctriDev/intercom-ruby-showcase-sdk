@@ -127,7 +127,7 @@ module OctridevIntercom
     IN_APP = 'in_app'
     EMAIL = 'email'
     WHATSAPP = 'whatsapp'
-    VALUES = ['in_app', 'email', 'whatsapp'].freeze
+    VALUES = %w[in_app email whatsapp].freeze
     def self.from_value(value)
       value
     end
@@ -174,7 +174,7 @@ module OctridevIntercom
   module RecipientType
     USER = 'user'
     LEAD = 'lead'
-    VALUES = ['user', 'lead'].freeze
+    VALUES = %w[user lead].freeze
     def self.from_value(value)
       value
     end
@@ -187,8 +187,7 @@ module OctridevIntercom
       details: 'details'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Error message
@@ -278,7 +277,7 @@ module OctridevIntercom
     DELIVERED = 'delivered'
     READ = 'read'
     FAILED = 'failed'
-    VALUES = ['sent', 'delivered', 'read', 'failed'].freeze
+    VALUES = %w[sent delivered read failed].freeze
     def self.from_value(value)
       value
     end
@@ -290,8 +289,7 @@ module OctridevIntercom
       starting_after: 'starting_after'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] Cursor for the next page
@@ -422,6 +420,7 @@ module OctridevIntercom
 
   class WhatsappMessageStatusList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       ruleset_id: 'ruleset_id',
@@ -477,7 +476,7 @@ module OctridevIntercom
     DELIVERED = 'delivered'
     READ = 'read'
     FAILED = 'failed'
-    VALUES = ['sent', 'delivered', 'read', 'failed'].freeze
+    VALUES = %w[sent delivered read failed].freeze
     def self.from_value(value)
       value
     end

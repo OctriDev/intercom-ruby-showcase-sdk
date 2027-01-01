@@ -82,7 +82,7 @@ module OctridevIntercom
     BOOLEAN = 'boolean'
     DATETIME = 'datetime'
     FILES = 'files'
-    VALUES = ['string', 'list', 'integer', 'decimal', 'boolean', 'datetime', 'files'].freeze
+    VALUES = %w[string list integer decimal boolean datetime files].freeze
     def self.from_value(value)
       value
     end
@@ -103,8 +103,7 @@ module OctridevIntercom
       archived: 'archived'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The name of the ticket type attribute

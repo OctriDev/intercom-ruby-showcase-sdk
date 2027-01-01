@@ -60,7 +60,7 @@ module OctridevIntercom
     COMPLETED = 'completed'
     NO_DATA = 'no_data'
     CANCELED = 'canceled'
-    VALUES = ['pending', 'in_progress', 'failed', 'completed', 'no_data', 'canceled'].freeze
+    VALUES = %w[pending in_progress failed completed no_data canceled].freeze
     def self.from_value(value)
       value
     end

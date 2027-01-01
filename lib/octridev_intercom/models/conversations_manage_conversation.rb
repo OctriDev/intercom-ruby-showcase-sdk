@@ -104,7 +104,7 @@ module OctridevIntercom
     ADMIN = 'admin'
     TEAM = 'team'
     BOT = 'bot'
-    VALUES = ['admin', 'team', 'bot'].freeze
+    VALUES = %w[admin team bot].freeze
     def self.from_value(value)
       value
     end

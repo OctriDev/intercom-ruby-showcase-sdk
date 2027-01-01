@@ -12,8 +12,7 @@ module OctridevIntercom
           admin_id: 'admin_id'
         }.freeze
         REQUIRED_FIELDS = %i[id].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = %i[admin_id].freeze
 
         # @return [String] The unique identifier of the tag to apply, as given by

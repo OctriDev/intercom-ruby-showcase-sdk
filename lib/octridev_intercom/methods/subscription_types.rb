@@ -12,8 +12,7 @@ module OctridevIntercom
           consent_type: 'consent_type'
         }.freeze
         REQUIRED_FIELDS = %i[id consent_type].freeze
-        DECODERS = {
-        }.freeze
+        DECODERS = {}.freeze
         NULLABLE_FIELDS = [].freeze
 
         # @return [String] The unique identifier for the subscription which is given

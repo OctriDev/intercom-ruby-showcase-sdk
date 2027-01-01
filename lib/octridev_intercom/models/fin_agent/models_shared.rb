@@ -60,7 +60,7 @@ module OctridevIntercom
   module FinAgentAttachmentType
     URL = 'url'
     FILE = 'file'
-    VALUES = ['url', 'file'].freeze
+    VALUES = %w[url file].freeze
     def self.from_value(value)
       value
     end
@@ -72,8 +72,7 @@ module OctridevIntercom
       attributes: 'attributes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Hash] Map of user attribute names to error messages.
@@ -103,8 +102,7 @@ module OctridevIntercom
       attributes: 'attributes'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [Hash] Map of conversation attribute names to error messages.
@@ -351,7 +349,7 @@ module OctridevIntercom
     OK = 'ok'
     GOOD = 'good'
     AMAZING = 'amazing'
-    VALUES = ['terrible', 'bad', 'ok', 'good', 'amazing'].freeze
+    VALUES = %w[terrible bad ok good amazing].freeze
     def self.from_value(value)
       value
     end
@@ -420,7 +418,7 @@ module OctridevIntercom
     USER = 'user'
     AGENT = 'agent'
     FIN = 'fin'
-    VALUES = ['user', 'agent', 'fin'].freeze
+    VALUES = %w[user agent fin].freeze
     def self.from_value(value)
       value
     end
@@ -608,7 +606,7 @@ module OctridevIntercom
   module FinAgentRepliedEventMessageSourcesItemType
     ARTICLE = 'article'
     EXTERNAL = 'external'
-    VALUES = ['article', 'external'].freeze
+    VALUES = %w[article external].freeze
     def self.from_value(value)
       value
     end
@@ -617,7 +615,7 @@ module OctridevIntercom
   module FinAgentRepliedEventStatus
     REPLYING = 'replying'
     AWAITING_USER_REPLY = 'awaiting_user_reply'
-    VALUES = ['replying', 'awaiting_user_reply'].freeze
+    VALUES = %w[replying awaiting_user_reply].freeze
     def self.from_value(value)
       value
     end

@@ -21,7 +21,7 @@ module OctridevIntercom
   module CreateConversationAttributeRelationshipRequestReferenceType
     ONE = 'one'
     MANY = 'many'
-    VALUES = ['one', 'many'].freeze
+    VALUES = %w[one many].freeze
     def self.from_value(value)
       value
     end
@@ -41,6 +41,7 @@ module OctridevIntercom
 
     def self.from_hash(hash)
       return hash unless hash.is_a?(::Hash)
+
       type = DISCRIMINATOR_MAPPING[hash['data_type']]&.call
       return type.from_hash(hash) if type
 
@@ -111,8 +112,8 @@ module OctridevIntercom
     DATETIME = 'datetime'
     RELATIONSHIP = 'relationship'
     FILES = 'files'
-    VALUES = [
-      'string', 'integer', 'list', 'decimal', 'boolean', 'datetime', 'relationship', 'files'
+    VALUES = %w[
+      string integer list decimal boolean datetime relationship files
     ].freeze
     def self.from_value(value)
       return value if VALUES.include?(value)
@@ -127,6 +128,7 @@ module OctridevIntercom
 
   class CreateConversationAttributeStringRequest
     include CreateConversationAttributeRequest
+
     FIELDS = {
       name: 'name',
       description: 'description',
@@ -194,8 +196,7 @@ module OctridevIntercom
       label: 'label'
     }.freeze
     REQUIRED_FIELDS = %i[label].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] The updated label for the option.
@@ -312,7 +313,7 @@ module OctridevIntercom
   module UpdateConversationAttributeRequestReferenceType
     ONE = 'one'
     MANY = 'many'
-    VALUES = ['one', 'many'].freeze
+    VALUES = %w[one many].freeze
     def self.from_value(value)
       value
     end

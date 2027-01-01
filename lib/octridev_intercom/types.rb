@@ -7,44 +7,64 @@
 module OctridevIntercom
   module AttachContactToConversationRequestCustomer
   end
+
   module CompanySearchRequestQuery
   end
+
   module ContactReplyConversationRequest
   end
+
   module ContactReplyTicketRequest
   end
+
   module ContactSearchRequestQuery
   end
+
   module ContentSearchResult
   end
+
   module ConversationAttribute
   end
+
   module CreateConversationAttributeRequest
   end
+
   module CreateDataAttributeRequest
   end
+
   module CreateTicketReplyWithCommentRequest
   end
+
   module CreateTicketRequestContactsItem
   end
+
   module CustomerRequest
   end
+
   module Datetime
   end
+
   module EventDetails
   end
+
   module ListDataEventsFilter
   end
+
   module MergePreviewResponse
   end
+
   module PaginatedResponseDataItem
   end
+
   module RedactConversationRequest
   end
+
   module ReplyConversationRequest
   end
+
   module SearchRequestQuery
   end
+
   module UpdateDataAttributeRequest
   end
 end

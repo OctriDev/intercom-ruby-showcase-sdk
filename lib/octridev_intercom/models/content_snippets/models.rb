@@ -24,8 +24,7 @@ module OctridevIntercom
       audience_ids: 'audience_ids'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[title body_markdown audience_ids].freeze
 
     # @return [String] String representing the object's type. Always has the value

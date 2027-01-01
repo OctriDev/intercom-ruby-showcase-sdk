@@ -70,7 +70,7 @@ module OctridevIntercom
     PENDING = 'pending'
     SUCCESS = 'success'
     FAILED = 'failed'
-    VALUES = ['pending', 'success', 'failed'].freeze
+    VALUES = %w[pending success failed].freeze
     def self.from_value(value)
       value
     end

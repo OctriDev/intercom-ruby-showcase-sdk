@@ -19,8 +19,7 @@ module OctridevIntercom
       ai_sales_agent_availability: 'ai_sales_agent_availability'
     }.freeze
     REQUIRED_FIELDS = %i[title].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[audience_ids].freeze
 
     # @return [String] The title of the content snippet.
@@ -71,6 +70,7 @@ module OctridevIntercom
   # A paginated list of content snippets.
   class ContentSnippetList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',
@@ -148,8 +148,7 @@ module OctridevIntercom
       ai_sales_agent_availability: 'ai_sales_agent_availability'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[audience_ids].freeze
 
     # @return [String] The title of the content snippet.

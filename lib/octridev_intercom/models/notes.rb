@@ -57,6 +57,7 @@ module OctridevIntercom
   # A paginated list of notes associated with a contact or a company.
   class NoteList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data',

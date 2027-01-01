@@ -7,13 +7,13 @@ module OctridevIntercom
   # A list of all activity log event types.
   class ActivityLogEventTypeList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       event_types: 'event_types'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] String representing the object's type. Always has the value
@@ -54,8 +54,7 @@ module OctridevIntercom
       name: 'name'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = [].freeze
 
     # @return [String] String representing the object's type. Always has the value

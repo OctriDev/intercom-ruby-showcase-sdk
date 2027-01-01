@@ -7,6 +7,7 @@ module OctridevIntercom
   # A list of ticket states associated with a given ticket type.
   class TicketStateList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'

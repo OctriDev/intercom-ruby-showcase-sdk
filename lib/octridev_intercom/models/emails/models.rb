@@ -7,6 +7,7 @@ module OctridevIntercom
   # A list of email settings
   class EmailList
     include ::Enumerable
+
     FIELDS = {
       type: 'type',
       data: 'data'
@@ -61,8 +62,7 @@ module OctridevIntercom
       updated_at: 'updated_at'
     }.freeze
     REQUIRED_FIELDS = [].freeze
-    DECODERS = {
-    }.freeze
+    DECODERS = {}.freeze
     NULLABLE_FIELDS = %i[forwarded_email_last_received_at].freeze
 
     # @return [String] The type of object
